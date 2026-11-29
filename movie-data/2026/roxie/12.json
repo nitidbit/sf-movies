@@ -71,6 +71,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-04T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261204-1800",
@@ -82,13 +89,6 @@
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-filipinana/#showtimes-20261204-1800",
     "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Director Rafael Manuel in person for a post […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "Minotaur",
-    "startTime": "2026-12-04T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
-    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",

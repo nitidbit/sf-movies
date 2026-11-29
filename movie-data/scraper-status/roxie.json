@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-11-28T13:51:32.708Z",
+  "generatedAt": "2026-11-29T13:51:29.014Z",
   "status": "discrepancies",
   "report": {
-    "matched": 74,
+    "matched": 65,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,10 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: Seven Samurai",
-        "startTime": "2026-11-28T17:00:00-08:00"
-      },
       {
         "title": "New People: An Eye for an Eye",
         "startTime": "2026-11-29T15:30:00-08:00"
