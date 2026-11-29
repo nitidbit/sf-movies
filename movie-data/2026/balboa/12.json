@@ -17,6 +17,14 @@
   },
   {
     "theater": "Balboa",
+    "title": "The Super Shangri-La Show",
+    "startTime": "2026-12-02T19:00:00-08:00",
+    "endTime": "2026-12-02T21:15:00-08:00",
+    "sourceUrl": "https://www.balboamovies.com/calendar-of-events/super-shangri-la-show-december-2",
+    "synopsis": "Strange movies presented by Kai Wada Roath at the haunted & historic Balboa theater in San Francisco!This film can be used with loyalty cards or our 2026 annual CinemaSFBay passesWEDNESDAY, december 2"
+  },
+  {
+    "theater": "Balboa",
     "title": "Club Kid",
     "startTime": "2026-12-03T19:00:00-08:00",
     "endTime": "2026-12-03T21:20:00-08:00",
