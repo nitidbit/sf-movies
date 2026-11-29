@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-11-28T13:40:18.209Z",
+  "generatedAt": "2026-11-29T13:40:13.306Z",
   "status": "discrepancies",
   "report": {
     "matched": 7,
@@ -23,6 +23,11 @@
         "scenefTitle": "MUSIC: Stephen Steinbrink, April Magazine, ersa"
       },
       {
+        "startTime": "2026-12-17T20:00:00-08:00",
+        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
+        "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
+      },
+      {
         "startTime": "2026-12-18T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
@@ -31,19 +36,15 @@
     "oursOnly": [
       {
         "title": "Ponyo",
-        "startTime": "2026-11-28T10:00:00-08:00"
-      },
-      {
-        "title": "Closed for a Private Event",
-        "startTime": "2026-11-28T12:30:00-08:00"
-      },
-      {
-        "title": "Ponyo",
         "startTime": "2026-11-29T10:00:00-08:00"
       },
       {
         "title": "Closed for a Private Event",
         "startTime": "2026-12-03T19:00:00-08:00"
+      },
+      {
+        "title": "FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man (Hosted by Adam Bergeron)",
+        "startTime": "2026-12-09T18:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: June McDoom, Eliana Glass (Presented by THROWIN' BO'S)",
@@ -86,6 +87,10 @@
       {
         "title": "Ponyo",
         "startTime": "2026-11-29T17:30:00-08:00"
+      },
+      {
+        "title": "The Thin Man",
+        "startTime": "2026-12-09T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
