@@ -17,14 +17,6 @@
   },
   {
     "theater": "Alamo",
-    "title": "Red Snow",
-    "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
-    "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
-  },
-  {
-    "theater": "Alamo",
     "title": "Lucid",
     "startTime": "2026-12-07T21:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/1a3bfea57ddb",
@@ -38,6 +30,30 @@
     "sourceUrl": "https://scenef.com/go/f21285aefcce",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe."
+  },
+  {
+    "theater": "Alamo",
+    "title": "National Lampoon's Christmas Vacation",
+    "startTime": "2026-12-07T16:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/122c86bebf73",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Lucid",
+    "startTime": "2026-12-07T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/788b1ddf2bd2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A young woman who leads a lonely, mundane existence in the real world but who has the perfect life in her lucid dreams which she can somehow control, meets a mysterious stranger who challenges her to turn her dream life into something a bit more adventurous. Then her dreams become more real than her reality and the line between the two starts to blur."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Red Snow",
+    "startTime": "2026-12-11T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/10e3c92fc9d4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Red Snow is a dramatic adventure that begins when Dylan, a Gwich'in soldier from the Canadian Arctic, is caught in an ambush in Panjwayi, Afghanistan. His capture and interrogation by a Taliban Commander releases a cache of memories connected to the love and death of his Inuit cousin, Asana, and binds him closer to a Pashtun family as they escape across treacherous landscapes and through a blizzard that becomes their key to survival."
   },
   {
     "theater": "Alamo",
@@ -314,8 +330,8 @@
   {
     "theater": "Alamo",
     "title": "National Lampoon's Christmas Vacation",
-    "startTime": "2026-12-07T16:00:00-08:00",
-    "sourceUrl": "https://scenef.com/go/122c86bebf73",
+    "startTime": "2026-12-07T15:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/117f74235e70",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
   },
@@ -323,9 +339,9 @@
     "theater": "Alamo",
     "title": "Lucid",
     "startTime": "2026-12-07T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/788b1ddf2bd2",
+    "sourceUrl": "https://scenef.com/go/99e8c05280c2",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "A young woman who leads a lonely, mundane existence in the real world but who has the perfect life in her lucid dreams which she can somehow control, meets a mysterious stranger who challenges her to turn her dream life into something a bit more adventurous. Then her dreams become more real than her reality and the line between the two starts to blur."
+    "synopsis": "A Canadian therapist has one last chance to keep his own personal life afloat by avoiding a job transfer to Gimli and working to help three patients suffering from extreme post-traumatic stress disorder."
   },
   {
     "theater": "Alamo",
@@ -355,9 +371,9 @@
     "theater": "Alamo",
     "title": "Red Snow",
     "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/10e3c92fc9d4",
+    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Red Snow is a dramatic adventure that begins when Dylan, a Gwich'in soldier from the Canadian Arctic, is caught in an ambush in Panjwayi, Afghanistan. His capture and interrogation by a Taliban Commander releases a cache of memories connected to the love and death of his Inuit cousin, Asana, and binds him closer to a Pashtun family as they escape across treacherous landscapes and through a blizzard that becomes their key to survival."
+    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
   },
   {
     "theater": "Alamo",
