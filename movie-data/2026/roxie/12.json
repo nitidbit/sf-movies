@@ -71,13 +71,6 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur",
-    "startTime": "2026-12-04T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
-    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261204-1800",
@@ -89,6 +82,13 @@
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-filipinana/#showtimes-20261204-1800",
     "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Director Rafael Manuel in person for a post […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-04T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",
@@ -225,17 +225,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "La Bola Negra",
-    "startTime": "2026-12-06T19:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261206-1945",
-    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur",
     "startTime": "2026-12-06T19:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261206-1945",
     "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Bola Negra",
+    "startTime": "2026-12-06T19:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261206-1945",
+    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
   },
   {
     "theater": "Roxie",
@@ -253,17 +253,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Josephine",
-    "startTime": "2026-12-08T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-08T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261208-1800",
     "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Josephine",
+    "startTime": "2026-12-08T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
+    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
   },
   {
     "theater": "Roxie",
