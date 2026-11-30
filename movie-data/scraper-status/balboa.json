@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-11-29T13:21:11.447Z",
+  "generatedAt": "2026-11-30T13:24:02.875Z",
   "status": "discrepancies",
   "report": {
-    "matched": 50,
+    "matched": 47,
     "timeMismatches": [],
     "titleMismatches": [],
     "oursOnly": [
@@ -14,10 +14,6 @@
       }
     ],
     "scenefOnly": [
-      {
-        "title": "The Cremator",
-        "startTime": "2026-11-29T19:30:00-08:00"
-      },
       {
         "title": "Club Kid",
         "startTime": "2026-12-04T19:30:00-08:00"
@@ -78,7 +74,7 @@
     "collapsedDuplicates": 3,
     "excluded": {
       "ours": 5,
-      "scenef": 0
+      "scenef": 43
     }
   }
 }
