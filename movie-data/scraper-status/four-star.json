@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-11-29T13:40:13.306Z",
+  "generatedAt": "2026-11-30T13:40:18.520Z",
   "status": "discrepancies",
   "report": {
-    "matched": 7,
+    "matched": 6,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -23,6 +23,11 @@
         "scenefTitle": "MUSIC: Stephen Steinbrink, April Magazine, ersa"
       },
       {
+        "startTime": "2026-12-11T19:30:00-08:00",
+        "ourTitle": "An Evening with JD Slater (Presented by DARK ENTRIES)",
+        "scenefTitle": "Dark Entries presents: An Evening with JD Slater"
+      },
+      {
         "startTime": "2026-12-17T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
         "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
@@ -34,10 +39,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "Ponyo",
-        "startTime": "2026-11-29T10:00:00-08:00"
-      },
       {
         "title": "Closed for a Private Event",
         "startTime": "2026-12-03T19:00:00-08:00"
@@ -77,25 +78,13 @@
     ],
     "scenefOnly": [
       {
-        "title": "Ponyo",
-        "startTime": "2026-11-29T12:30:00-08:00"
-      },
-      {
-        "title": "Ponyo",
-        "startTime": "2026-11-29T15:00:00-08:00"
-      },
-      {
-        "title": "Ponyo",
-        "startTime": "2026-11-29T17:30:00-08:00"
-      },
-      {
         "title": "The Thin Man",
         "startTime": "2026-12-09T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
+      "ours": 5,
       "scenef": 0
     }
   }
