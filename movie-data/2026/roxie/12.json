@@ -36,17 +36,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Fatherland",
-    "startTime": "2026-12-02T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261202-1800",
-    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Santacon",
     "startTime": "2026-12-02T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/santacon-2/#showtimes-20261202-1800",
     "synopsis": "In attendance for a special post-film Q&A will be original Santas John Law and Rob Schmitt, as well as other surprise guests. Today, Santacon […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-02T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261202-1800",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
   },
   {
     "theater": "Roxie",
@@ -71,6 +71,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-04T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261204-1800",
@@ -82,13 +89,6 @@
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-filipinana/#showtimes-20261204-1800",
     "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Director Rafael Manuel in person for a post […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "Minotaur",
-    "startTime": "2026-12-04T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
-    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",
@@ -169,6 +169,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-05T20:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/you-can-see-everything/#showtimes-20261205-2025",
+    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Remake",
     "startTime": "2026-12-06T12:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/remake/#showtimes-20261206-1200",
@@ -176,17 +183,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Cameron Winter at Carnegie Hall (35mm)",
-    "startTime": "2026-12-06T13:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/#showtimes-20261206-1300",
-    "synopsis": "Cameron Winter, in December 2025, after a months-long sold-out tour with his band Geese, returned to New York to play a single show at […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "New People: Cookie Queens",
     "startTime": "2026-12-06T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-cookie-queens/#showtimes-20261206-1300",
     "synopsis": "This screening will take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Followed by a post-screening filmmaker Q&A with Cookie […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Cameron Winter at Carnegie Hall (35mm)",
+    "startTime": "2026-12-06T13:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/#showtimes-20261206-1300",
+    "synopsis": "Cameron Winter, in December 2025, after a months-long sold-out tour with his band Geese, returned to New York to play a single show at […]"
   },
   {
     "theater": "Roxie",
@@ -225,17 +232,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur",
-    "startTime": "2026-12-06T19:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261206-1945",
-    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "La Bola Negra",
     "startTime": "2026-12-06T19:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261206-1945",
     "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-06T19:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261206-1945",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",
@@ -253,6 +260,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Josephine",
+    "startTime": "2026-12-07T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261207-2030",
+    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-08T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261208-1800",
@@ -267,10 +281,52 @@
   },
   {
     "theater": "Roxie",
+    "title": "Women on the Verge of a Nervous Breakdown (35mm)",
+    "startTime": "2026-12-08T20:35:00-08:00",
+    "sourceUrl": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/#showtimes-20261208-2035",
+    "synopsis": "Part of IN THE MOOD FOR ALMODÓVAR, presented in anticipation of our upcoming run of BITTER CHRISTMAS. This fast-paced celebration of hysteria put Almodóvar […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "On the Road (En el Camino)",
+    "startTime": "2026-12-08T20:35:00-08:00",
+    "sourceUrl": "https://roxie.com/film/on-the-road-en-el-camino/#showtimes-20261208-2035",
+    "synopsis": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets ‘Muñeco’, a hard-edged driver […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "BAVC MediaMaker Fellowship Pitch & Party 2026",
     "startTime": "2026-12-09T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/bavc-mediamaker-fellowship-pitch-party-2026/#showtimes-20261209-1800",
     "synopsis": "Presented by BAVC Media Join us for the MediaMaker 2026 Pitch and Party! We will be bringing together filmmakers, alumni, industry, and BAVC community […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-09T18:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261209-1805",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-09T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/you-can-see-everything/#showtimes-20261209-2000",
+    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Bola Negra",
+    "startTime": "2026-12-09T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261209-2030",
+    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "NAZA",
+    "startTime": "2026-12-10T16:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/naza/#showtimes-20261210-1600",
+    "synopsis": "NAZA is also playing at NEW PEOPLE In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass […]"
   },
   {
     "theater": "Roxie",
@@ -285,6 +341,13 @@
     "startTime": "2026-12-10T18:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-in-the-mood-for-love/#showtimes-20261210-1810",
     "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Hong Kong, 1962: Chow Mo-wan (Tony Leung Chiu-wai) […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "On the Road (En el Camino)",
+    "startTime": "2026-12-10T18:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/on-the-road-en-el-camino/#showtimes-20261210-1820",
+    "synopsis": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets ‘Muñeco’, a hard-edged driver […]"
   },
   {
     "theater": "Roxie",
@@ -327,6 +390,13 @@
     "startTime": "2026-12-12T12:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/case-137/#showtimes-20261212-1200",
     "synopsis": "This screening is a fundraiser for the National Association for Civilian Oversight of Law Enforcement (NACOLE). For over thirty years, NACOLE has worked to make civilian […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2026-12-12T15:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261212-1510",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
   },
   {
     "theater": "Roxie",
