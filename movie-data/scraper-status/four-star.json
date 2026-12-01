@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-11-30T13:40:18.520Z",
+  "generatedAt": "2026-12-01T13:45:16.413Z",
   "status": "discrepancies",
   "report": {
     "matched": 6,
@@ -44,12 +44,28 @@
         "startTime": "2026-12-03T19:00:00-08:00"
       },
       {
+        "title": "Babe W/ Live SFPL Storytime",
+        "startTime": "2026-12-05T10:00:00-08:00"
+      },
+      {
+        "title": "Babe W/ Live SFPL Storytime",
+        "startTime": "2026-12-06T10:00:00-08:00"
+      },
+      {
         "title": "FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man (Hosted by Adam Bergeron)",
         "startTime": "2026-12-09T18:00:00-08:00"
       },
       {
+        "title": "Holiday Rankin/Bass Block",
+        "startTime": "2026-12-12T10:00:00-08:00"
+      },
+      {
         "title": "LIVE MUSIC: June McDoom, Eliana Glass (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-12T20:00:00-08:00"
+      },
+      {
+        "title": "Holiday Rankin/Bass Block",
+        "startTime": "2026-12-13T10:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Tracey Nelson (Presented by THROWIN' BO'S)",
@@ -58,6 +74,22 @@
       {
         "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-16T20:00:00-08:00"
+      },
+      {
+        "title": "Holiday Cartoon Block",
+        "startTime": "2026-12-19T10:00:00-08:00"
+      },
+      {
+        "title": "Holiday Cartoon Block",
+        "startTime": "2026-12-20T10:00:00-08:00"
+      },
+      {
+        "title": "KPop Demon Hunters",
+        "startTime": "2026-12-26T10:00:00-08:00"
+      },
+      {
+        "title": "KPop Demon Hunters",
+        "startTime": "2026-12-27T10:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
@@ -78,13 +110,29 @@
     ],
     "scenefOnly": [
       {
+        "title": "Castration Movie iii.ii: Junior Ghosts",
+        "startTime": "2026-12-05T15:15:00-08:00"
+      },
+      {
+        "title": "Castration Movie iii.ii: Junior Ghosts",
+        "startTime": "2026-12-06T12:30:00-08:00"
+      },
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-06T15:30:00-08:00"
+      },
+      {
         "title": "The Thin Man",
         "startTime": "2026-12-09T19:00:00-08:00"
+      },
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-12T12:30:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 5,
+      "ours": 3,
       "scenef": 0
     }
   }
