@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-01T13:45:16.413Z",
+  "generatedAt": "2026-12-02T13:44:53.665Z",
   "status": "discrepancies",
   "report": {
-    "matched": 6,
+    "matched": 7,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -44,11 +44,11 @@
         "startTime": "2026-12-03T19:00:00-08:00"
       },
       {
-        "title": "Babe W/ Live SFPL Storytime",
+        "title": "Babe (plus SF Public Library Story-time)",
         "startTime": "2026-12-05T10:00:00-08:00"
       },
       {
-        "title": "Babe W/ Live SFPL Storytime",
+        "title": "Babe (plus SF Public Library Story-time)",
         "startTime": "2026-12-06T10:00:00-08:00"
       },
       {
@@ -56,7 +56,7 @@
         "startTime": "2026-12-09T18:00:00-08:00"
       },
       {
-        "title": "Holiday Rankin/Bass Block",
+        "title": "Holiday Stop-motion Animations",
         "startTime": "2026-12-12T10:00:00-08:00"
       },
       {
@@ -64,7 +64,7 @@
         "startTime": "2026-12-12T20:00:00-08:00"
       },
       {
-        "title": "Holiday Rankin/Bass Block",
+        "title": "Holiday Stop-motion Animations",
         "startTime": "2026-12-13T10:00:00-08:00"
       },
       {
@@ -76,11 +76,11 @@
         "startTime": "2026-12-16T20:00:00-08:00"
       },
       {
-        "title": "Holiday Cartoon Block",
+        "title": "Winter Wonderland Cartoons",
         "startTime": "2026-12-19T10:00:00-08:00"
       },
       {
-        "title": "Holiday Cartoon Block",
+        "title": "Winter Wonderland Cartoons",
         "startTime": "2026-12-20T10:00:00-08:00"
       },
       {
@@ -109,6 +109,10 @@
       }
     ],
     "scenefOnly": [
+      {
+        "title": "Orfeo",
+        "startTime": "2026-12-05T12:45:00-08:00"
+      },
       {
         "title": "Castration Movie iii.ii: Junior Ghosts",
         "startTime": "2026-12-05T15:15:00-08:00"
