@@ -49,14 +49,6 @@
   },
   {
     "theater": "Alamo",
-    "title": "Red Snow",
-    "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
-    "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
-  },
-  {
-    "theater": "Alamo",
     "title": "The Hunger Games: Sunrise on the Reaping",
     "startTime": "2026-12-01T13:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/e5207508a75b",
@@ -177,6 +169,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Red Snow",
+    "startTime": "2026-12-11T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f21285aefcce",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Hunger Games: Sunrise on the Reaping",
     "startTime": "2026-12-02T14:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/5615ed105fbb",
@@ -281,11 +281,43 @@
   },
   {
     "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-03T13:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4a4edb3101c0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-03T13:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1f81b270bb4a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-03T13:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0881bd17c124",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Hunger Games: Sunrise on the Reaping",
     "startTime": "2026-12-03T14:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/4a1127e8cffd",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-03T14:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/de8b617c46b5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
   },
   {
     "theater": "Alamo",
@@ -297,11 +329,43 @@
   },
   {
     "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-03T16:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a8002c1120c2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-03T17:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2febf5e38efb",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
     "title": "Elsinore",
     "startTime": "2026-12-03T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/67b7e76e6a5a",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-03T19:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5bc1efd313c3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-03T20:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a74458eca9e9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
   },
   {
     "theater": "Alamo",
@@ -314,10 +378,186 @@
   {
     "theater": "Alamo",
     "title": "Elsinore",
+    "startTime": "2026-12-03T21:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8c3612dc90e6",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-03T22:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b04927248647",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-04T11:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/388ae62480fb",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-04T11:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8874611ca309",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-04T11:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9e671ff9dde3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-04T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6701add6d05e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-04T13:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b59c1efe0edd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-04T14:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d515e0a80a2d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-04T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9e705c03aa5d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-04T15:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8a19e60f2381",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-04T15:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4c2ef1865445",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-04T16:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a34e49e28328",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-04T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4da5a292206e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-04T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b2c22689152d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
     "startTime": "2026-12-04T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/6cff5335be13",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-04T19:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/fac71981fbd8",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-04T21:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1cb241842226",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-04T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/720ef54978d7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-04T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/24534cad7592",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-04T22:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3c3125c50e63",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-05T11:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f4ceac6e5634",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-05T11:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/49007e44479b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-05T11:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6f422688041a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
   },
   {
     "theater": "Alamo",
@@ -329,11 +569,395 @@
   },
   {
     "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-05T12:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f9a15a515574",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-05T14:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/33fa1989e6f4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-05T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d5f99364cf6d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elf",
+    "startTime": "2026-12-05T15:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1e19fbc9a987",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-05T15:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/faecb1317ada",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-05T15:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/dd5d5583195e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-05T17:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/337613950e4c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-05T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1c7cfb1e4e73",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-05T18:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/85aed1407976",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-05T18:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/64ddc6ed6e17",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-05T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/086cd9e75c20",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-05T21:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/762e90709fff",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-05T21:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/fdd61dfe877f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-05T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/076170344c08",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-06T11:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3952b879075b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-06T12:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/cfddaf7f93e4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-06T12:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/ee0b11a9b114",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-06T12:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d526a8fa5cd3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-06T13:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e0a5406c1e38",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-06T14:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d296926c1850",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-06T15:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/dfc3edbaf434",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-06T15:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8ce18020f080",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-06T16:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f3e30ed8db81",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-06T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d2e2fc320a49",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-06T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/75a8cfca9b1d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-06T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e9cd38afad4b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-06T19:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/14fe29817483",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-06T21:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e92e96bbf8e8",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-06T21:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8e9152a0bf73",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-06T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9d3243e5b2b2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-06T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1423d1d04d10",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-07T11:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4d468a8ec063",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-07T11:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5095b3cb86d5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-07T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2a74564e3193",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-07T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/655fb2b3cfd0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-07T12:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/114d864ecf27",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-07T14:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2897b2d1f60c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-07T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1a64e382f848",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-07T15:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2d89c42f1046",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-07T15:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d9587ad1ce87",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
     "title": "National Lampoon's Christmas Vacation",
     "startTime": "2026-12-07T15:40:00-08:00",
     "sourceUrl": "https://scenef.com/go/117f74235e70",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-07T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0a3d2d5ca5ba",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-07T18:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/369f327a78c0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-07T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/ce1bcdd8f6cc",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-07T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4e0007f6ef39",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-07T18:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d21b5dc92fb0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-07T21:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4f8e1b111dd0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-07T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/60c459ca5d10",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-07T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6118028f6e0e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
   },
   {
     "theater": "Alamo",
@@ -345,11 +969,243 @@
   },
   {
     "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-07T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c2dd614c59bd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-08T11:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0c4df8bc9952",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-08T11:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a97572b9ca0d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-08T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/92ddce7a6f4d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-08T12:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0dac9a121a3f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-08T14:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/53a74dbcb505",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-08T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6d50c10e410a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-08T15:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/550fc782a059",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-08T15:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/44e8a70f5974",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-08T16:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2159a4262432",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-08T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d032261b31c9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-08T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b11f59379b97",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-08T18:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/de204890fdcb",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-08T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1f2d332ce5b5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-08T19:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/11bf30c819c5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-08T21:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5ccbbe31dc72",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
     "title": "American Psycho",
     "startTime": "2026-12-08T21:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/d1f5145c8364",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-08T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f6c4a93af277",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-08T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/92bcc15329da",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-09T11:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/661dda6f380d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-09T11:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4b11b380f60e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-09T11:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1c1aa4794d97",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-09T11:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/776800aff7cd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-09T11:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5040bf0163ec",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-09T14:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/65602869553c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Paper Tiger",
+    "startTime": "2026-12-09T14:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/bfc478872db4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-09T14:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6ecc7aeeef69",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-09T14:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/63d3b6d200b4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-09T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/90b48bad50e5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-09T17:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/180a934f47b3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
   },
   {
     "theater": "Alamo",
@@ -361,6 +1217,38 @@
   },
   {
     "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-09T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/479265f3342e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-09T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/daaa5e87b769",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-09T20:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0b97b08fd33a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Elsinore",
+    "startTime": "2026-12-09T21:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8e2fc91dbc79",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Arrival + Unarius Mixtape",
     "startTime": "2026-12-09T21:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/494b3cbdbbd4",
@@ -369,11 +1257,27 @@
   },
   {
     "theater": "Alamo",
+    "title": "Club Kid",
+    "startTime": "2026-12-09T21:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/10bee4a6165e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-09T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/690f5b1ab021",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break."
+  },
+  {
+    "theater": "Alamo",
     "title": "Red Snow",
     "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/f21285aefcce",
+    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe."
+    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
   },
   {
     "theater": "Alamo",
@@ -422,6 +1326,14 @@
     "sourceUrl": "https://scenef.com/go/7b5e65c60672",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Black Christmas",
+    "startTime": "2026-12-15T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/96d22fef8a2f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
   },
   {
     "theater": "Alamo",

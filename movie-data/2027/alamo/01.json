@@ -17,11 +17,35 @@
   },
   {
     "theater": "Alamo",
+    "title": "Murder Party",
+    "startTime": "2027-01-08T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/04809caa5be7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A random invitation to a Halloween party leads a man into the hands of a rogue collective sparking a bloodbath of mishap, mayhem and hilarity."
+  },
+  {
+    "theater": "Alamo",
     "title": "Nirvanna the Band the Show the Movie",
     "startTime": "2027-01-10T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/40948ec97d80",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Blue Ruin",
+    "startTime": "2027-01-15T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c9e78f000d6b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When the quiet life of a beach bum is upended by dreadful news, he sets off for his childhood home to carry out an act of vengeance. However, he proves an inept assassin and finds himself in a brutal fight to protect his estranged family."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Green Room",
+    "startTime": "2027-01-22T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4fed5b9e0110",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar."
   },
   {
     "theater": "Alamo",
