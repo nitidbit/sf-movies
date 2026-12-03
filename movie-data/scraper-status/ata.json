@@ -1,17 +1,23 @@
 {
   "slug": "ata",
   "theater": "ATA",
-  "generatedAt": "2026-12-02T14:21:30.274Z",
-  "status": "ok",
+  "generatedAt": "2026-12-03T14:21:08.907Z",
+  "status": "discrepancies",
   "report": {
-    "matched": 1,
+    "matched": 2,
     "timeMismatches": [],
-    "titleMismatches": [],
+    "titleMismatches": [
+      {
+        "startTime": "2026-12-05T20:00:00-08:00",
+        "ourTitle": "Other Cinema: Beam Me Up &#8211; Visions of Wonder from David Cox",
+        "scenefTitle": "Other Cinema: Beam Me Up - Visions of Wonder from David Cox"
+      }
+    ],
     "oursOnly": [],
     "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 1,
+      "ours": 0,
       "scenef": 0
     }
   }
