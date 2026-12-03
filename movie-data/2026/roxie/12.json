@@ -71,17 +71,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
-    "startTime": "2026-12-04T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261204-1800",
-    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur",
     "startTime": "2026-12-04T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261204-1800",
     "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2026-12-04T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261204-1800",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
   },
   {
     "theater": "Roxie",
@@ -95,7 +95,7 @@
     "title": "Josephine",
     "startTime": "2026-12-04T20:35:00-08:00",
     "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261204-2035",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -158,7 +158,7 @@
     "title": "Josephine",
     "startTime": "2026-12-05T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261205-1800",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -221,7 +221,7 @@
     "title": "Josephine",
     "startTime": "2026-12-06T17:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261206-1710",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -232,17 +232,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur",
-    "startTime": "2026-12-06T19:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261206-1945",
-    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "La Bola Negra",
     "startTime": "2026-12-06T19:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261206-1945",
     "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-06T19:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261206-1945",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",
@@ -263,7 +263,14 @@
     "title": "Josephine",
     "startTime": "2026-12-07T20:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261207-2030",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Josephine",
+    "startTime": "2026-12-08T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -274,10 +281,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Josephine",
-    "startTime": "2026-12-08T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
-    "synopsis": "Child actor Mason Reeves and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in person for a […]"
+    "title": "On the Road (En el Camino)",
+    "startTime": "2026-12-08T20:35:00-08:00",
+    "sourceUrl": "https://roxie.com/film/on-the-road-en-el-camino/#showtimes-20261208-2035",
+    "synopsis": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets ‘Muñeco’, a hard-edged driver […]"
   },
   {
     "theater": "Roxie",
@@ -285,13 +292,6 @@
     "startTime": "2026-12-08T20:35:00-08:00",
     "sourceUrl": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/#showtimes-20261208-2035",
     "synopsis": "Part of IN THE MOOD FOR ALMODÓVAR, presented in anticipation of our upcoming run of BITTER CHRISTMAS. This fast-paced celebration of hysteria put Almodóvar […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "On the Road (En el Camino)",
-    "startTime": "2026-12-08T20:35:00-08:00",
-    "sourceUrl": "https://roxie.com/film/on-the-road-en-el-camino/#showtimes-20261208-2035",
-    "synopsis": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets ‘Muñeco’, a hard-edged driver […]"
   },
   {
     "theater": "Roxie",
@@ -393,17 +393,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
-    "startTime": "2026-12-12T15:10:00-08:00",
-    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261212-1510",
-    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "The Friend’s House Is Here",
     "startTime": "2026-12-12T15:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261212-1510",
     "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2026-12-12T15:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261212-1510",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
   },
   {
     "theater": "Roxie",
@@ -470,6 +470,20 @@
   },
   {
     "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-13T18:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261213-1810",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Arthouse 50: Polyester in Odorama",
+    "startTime": "2026-12-14T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/arthouse-50-polyester/#showtimes-20261214-1800",
+    "synopsis": "Celebrating Frameline‘s 50th anniversary alongside the Roxie’s 50 years as an arthouse cinema, as part of our Arthouse 50 series. A fitting occasion to […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Bitter Christmas",
     "startTime": "2026-12-16T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261216-1800",
@@ -530,6 +544,13 @@
     "startTime": "2026-12-19T17:50:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261219-1750",
     "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Arthouse 50: Polyester in Odorama",
+    "startTime": "2026-12-19T21:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/arthouse-50-polyester/#showtimes-20261219-2145",
+    "synopsis": "Celebrating Frameline‘s 50th anniversary alongside the Roxie’s 50 years as an arthouse cinema, as part of our Arthouse 50 series. A fitting occasion to […]"
   },
   {
     "theater": "Roxie",
