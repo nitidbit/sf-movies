@@ -1,10 +1,10 @@
 {
   "slug": "ata",
   "theater": "ATA",
-  "generatedAt": "2026-12-03T14:21:08.907Z",
+  "generatedAt": "2026-12-04T14:15:45.608Z",
   "status": "discrepancies",
   "report": {
-    "matched": 2,
+    "matched": 1,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -17,7 +17,7 @@
     "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 0,
+      "ours": 1,
       "scenef": 0
     }
   }
