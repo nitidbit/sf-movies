@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-03T13:53:47.185Z",
+  "generatedAt": "2026-12-04T13:51:16.926Z",
   "status": "discrepancies",
   "report": {
-    "matched": 60,
+    "matched": 62,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -67,6 +67,14 @@
         "startTime": "2026-12-13T13:00:00-08:00"
       },
       {
+        "title": "New People: Merry Christmas, Mr. Lawrence",
+        "startTime": "2026-12-13T15:20:00-08:00"
+      },
+      {
+        "title": "New People: Merry Christmas, Mr. Lawrence",
+        "startTime": "2026-12-17T18:00:00-08:00"
+      },
+      {
         "title": "Paran",
         "startTime": "2026-12-19T11:45:00-08:00"
       },
@@ -79,19 +87,10 @@
         "startTime": "2026-12-19T18:30:00-08:00"
       }
     ],
-    "scenefOnly": [
-      {
-        "title": "All of a Sudden",
-        "startTime": "2026-12-26T15:30:00-08:00"
-      },
-      {
-        "title": "La Gradiva",
-        "startTime": "2026-12-26T19:20:00-08:00"
-      }
-    ],
+    "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 4,
+      "ours": 3,
       "scenef": 0
     }
   }
