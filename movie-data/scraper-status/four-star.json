@@ -1,16 +1,21 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-04T13:40:41.214Z",
+  "generatedAt": "2026-12-05T13:40:31.382Z",
   "status": "discrepancies",
   "report": {
-    "matched": 24,
+    "matched": 38,
     "timeMismatches": [],
     "titleMismatches": [
       {
-        "startTime": "2026-12-04T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: The Crooked Jades (10th Album Release Show)",
-        "scenefTitle": "LIVE MUSIC: Crooked Jades (10th Album Release)"
+        "startTime": "2026-12-05T15:15:00-08:00",
+        "ourTitle": "Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage",
+        "scenefTitle": "Castration Movie iii.ii: Junior Ghosts"
+      },
+      {
+        "startTime": "2026-12-06T12:30:00-08:00",
+        "ourTitle": "Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage",
+        "scenefTitle": "Castration Movie iii.ii: Junior Ghosts"
       },
       {
         "startTime": "2026-12-06T20:00:00-08:00",
@@ -83,6 +88,10 @@
         "startTime": "2026-12-27T10:00:00-08:00"
       },
       {
+        "title": "Closed for a Private Event",
+        "startTime": "2026-12-29T19:00:00-08:00"
+      },
+      {
         "title": "LIVE MUSIC: Angela Autumn, Abbie McAllister (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-24T20:00:00-08:00"
       },
@@ -101,77 +110,13 @@
     ],
     "scenefOnly": [
       {
-        "title": "Zi",
-        "startTime": "2026-12-05T12:30:00-08:00"
-      },
-      {
-        "title": "Castration Movie iii.ii: Junior Ghosts",
-        "startTime": "2026-12-05T15:15:00-08:00"
-      },
-      {
-        "title": "Castration Movie iii.ii: Junior Ghosts",
-        "startTime": "2026-12-06T12:30:00-08:00"
-      },
-      {
-        "title": "Orfeo",
-        "startTime": "2026-12-06T15:30:00-08:00"
-      },
-      {
         "title": "The Thin Man",
         "startTime": "2026-12-09T19:00:00-08:00"
-      },
-      {
-        "title": "Orfeo",
-        "startTime": "2026-12-12T12:30:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-26T12:30:00-08:00"
-      },
-      {
-        "title": "Doctor Zhivago",
-        "startTime": "2026-12-26T15:15:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-26T19:30:00-08:00"
-      },
-      {
-        "title": "The Thing",
-        "startTime": "2026-12-27T12:15:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-27T14:45:00-08:00"
-      },
-      {
-        "title": "Dance Freak",
-        "startTime": "2026-12-27T17:15:00-08:00"
-      },
-      {
-        "title": "Alantutorial",
-        "startTime": "2026-12-27T19:45:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-28T16:30:00-08:00"
-      },
-      {
-        "title": "Doctor Zhivago",
-        "startTime": "2026-12-28T19:00:00-08:00"
-      },
-      {
-        "title": "Fargo",
-        "startTime": "2026-12-30T17:00:00-08:00"
-      },
-      {
-        "title": "Dead Mountaineer's Hotel",
-        "startTime": "2026-12-30T19:30:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
+      "ours": 4,
       "scenef": 0
     }
   }
