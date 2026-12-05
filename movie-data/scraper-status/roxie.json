@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-04T13:51:16.926Z",
+  "generatedAt": "2026-12-05T13:51:03.616Z",
   "status": "discrepancies",
   "report": {
-    "matched": 62,
+    "matched": 75,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,14 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: Filipiñana",
-        "startTime": "2026-12-04T18:00:00-08:00"
-      },
-      {
-        "title": "New People: In the Mood for Love",
-        "startTime": "2026-12-04T20:45:00-08:00"
-      },
       {
         "title": "New People: All of a Sudden",
         "startTime": "2026-12-05T15:00:00-08:00"
@@ -79,6 +71,10 @@
         "startTime": "2026-12-19T11:45:00-08:00"
       },
       {
+        "title": "New People: Rex: A Dinosaur’s Story",
+        "startTime": "2026-12-19T13:10:00-08:00"
+      },
+      {
         "title": "New People: The Promised Land",
         "startTime": "2026-12-19T15:30:00-08:00"
       },
@@ -87,7 +83,12 @@
         "startTime": "2026-12-19T18:30:00-08:00"
       }
     ],
-    "scenefOnly": [],
+    "scenefOnly": [
+      {
+        "title": "La Gradiva",
+        "startTime": "2026-12-27T16:50:00-08:00"
+      }
+    ],
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,
