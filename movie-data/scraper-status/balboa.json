@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-04T13:22:38.073Z",
+  "generatedAt": "2026-12-05T13:21:25.618Z",
   "status": "discrepancies",
   "report": {
-    "matched": 83,
+    "matched": 80,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -36,10 +36,6 @@
       {
         "title": "Club Kid",
         "startTime": "2026-12-05T19:30:00-08:00"
-      },
-      {
-        "title": "Club Kid",
-        "startTime": "2026-12-08T16:30:00-08:00"
       },
       {
         "title": "Werwulf",
@@ -144,7 +140,7 @@
     ],
     "collapsedDuplicates": 1,
     "excluded": {
-      "ours": 0,
+      "ours": 3,
       "scenef": 0
     }
   }
