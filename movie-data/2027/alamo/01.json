@@ -49,6 +49,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Green Knight",
+    "startTime": "2027-01-24T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d96c652e60c6",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "An epic fantasy adventure based on the timeless Arthurian legend, The Green Knight tells the story of Sir Gawain, King Arthur's reckless and headstrong nephew, who embarks on a daring quest to confront the eponymous Green Knight, a gigantic emerald-skinned stranger and tester of men."
+  },
+  {
+    "theater": "Alamo",
     "title": "Cameron Winter at Carnegie Hall",
     "startTime": "2027-01-28T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/3547b368cbf7",
