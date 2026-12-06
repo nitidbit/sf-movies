@@ -569,14 +569,6 @@
   },
   {
     "theater": "Alamo",
-    "title": "Red Snow",
-    "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/f21285aefcce",
-    "attribution": "Showtimes via SceneF.com",
-    "synopsis": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe."
-  },
-  {
-    "theater": "Alamo",
     "title": "Elsinore",
     "startTime": "2026-12-05T11:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/f4ceac6e5634",
@@ -718,6 +710,14 @@
     "sourceUrl": "https://scenef.com/go/076170344c08",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Red Snow",
+    "startTime": "2026-12-11T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
   },
   {
     "theater": "Alamo",
@@ -1363,9 +1363,9 @@
     "theater": "Alamo",
     "title": "Red Snow",
     "startTime": "2026-12-11T21:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/f997ef5ef594",
+    "sourceUrl": "https://scenef.com/go/f21285aefcce",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red."
+    "synopsis": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe."
   },
   {
     "theater": "Alamo",
