@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-05T13:51:03.616Z",
+  "generatedAt": "2026-12-06T13:51:19.215Z",
   "status": "discrepancies",
   "report": {
-    "matched": 75,
+    "matched": 68,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,14 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: All of a Sudden",
-        "startTime": "2026-12-05T15:00:00-08:00"
-      },
-      {
-        "title": "New People: Tampopo",
-        "startTime": "2026-12-05T18:45:00-08:00"
-      },
       {
         "title": "New People: Cookie Queens",
         "startTime": "2026-12-06T13:00:00-08:00"
@@ -84,6 +76,10 @@
       }
     ],
     "scenefOnly": [
+      {
+        "title": "The Friend's House is Here",
+        "startTime": "2026-12-14T20:30:00-08:00"
+      },
       {
         "title": "La Gradiva",
         "startTime": "2026-12-27T16:50:00-08:00"
