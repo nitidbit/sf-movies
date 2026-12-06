@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-05T13:40:31.382Z",
+  "generatedAt": "2026-12-06T13:40:18.709Z",
   "status": "discrepancies",
   "report": {
-    "matched": 38,
+    "matched": 36,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-05T15:15:00-08:00",
-        "ourTitle": "Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage",
-        "scenefTitle": "Castration Movie iii.ii: Junior Ghosts"
-      },
       {
         "startTime": "2026-12-06T12:30:00-08:00",
         "ourTitle": "Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage",
@@ -39,10 +34,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "Babe (plus SF Public Library Story-time)",
-        "startTime": "2026-12-05T10:00:00-08:00"
-      },
       {
         "title": "Babe (plus SF Public Library Story-time)",
         "startTime": "2026-12-06T10:00:00-08:00"
