@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-06T13:51:19.215Z",
+  "generatedAt": "2026-12-07T13:51:06.102Z",
   "status": "discrepancies",
   "report": {
-    "matched": 68,
+    "matched": 60,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,14 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: Cookie Queens",
-        "startTime": "2026-12-06T13:00:00-08:00"
-      },
-      {
-        "title": "New People: Tampopo",
-        "startTime": "2026-12-06T16:00:00-08:00"
-      },
       {
         "title": "BAVC MediaMaker Fellowship Pitch & Party 2026",
         "startTime": "2026-12-09T18:00:00-08:00"
