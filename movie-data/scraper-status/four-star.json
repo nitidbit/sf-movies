@@ -1,22 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-06T13:40:18.709Z",
+  "generatedAt": "2026-12-07T13:39:50.775Z",
   "status": "discrepancies",
   "report": {
-    "matched": 36,
+    "matched": 35,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-06T12:30:00-08:00",
-        "ourTitle": "Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage",
-        "scenefTitle": "Castration Movie iii.ii: Junior Ghosts"
-      },
-      {
-        "startTime": "2026-12-06T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Stephen Steinbrink (Record Release), April Magazine, ersa",
-        "scenefTitle": "MUSIC: Stephen Steinbrink, April Magazine, ersa"
-      },
       {
         "startTime": "2026-12-11T19:30:00-08:00",
         "ourTitle": "An Evening with JD Slater (Presented by DARK ENTRIES)",
@@ -24,7 +14,7 @@
       },
       {
         "startTime": "2026-12-17T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
+        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Solo), R.E. Seraphin",
         "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
       },
       {
@@ -34,10 +24,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "Babe (plus SF Public Library Story-time)",
-        "startTime": "2026-12-06T10:00:00-08:00"
-      },
       {
         "title": "FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man (Hosted by Adam Bergeron)",
         "startTime": "2026-12-09T18:00:00-08:00"
