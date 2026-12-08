@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-07T13:51:06.102Z",
+  "generatedAt": "2026-12-08T13:51:25.420Z",
   "status": "discrepancies",
   "report": {
-    "matched": 60,
+    "matched": 62,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -51,6 +51,14 @@
         "startTime": "2026-12-17T18:00:00-08:00"
       },
       {
+        "title": "New People: In the Mood for Love",
+        "startTime": "2026-12-17T20:35:00-08:00"
+      },
+      {
+        "title": "New People: Tokyo Godfathers",
+        "startTime": "2026-12-18T18:20:00-08:00"
+      },
+      {
         "title": "Paran",
         "startTime": "2026-12-19T11:45:00-08:00"
       },
@@ -65,18 +73,13 @@
       {
         "title": "Floating Features: A Christmas Story",
         "startTime": "2026-12-19T18:30:00-08:00"
-      }
-    ],
-    "scenefOnly": [
-      {
-        "title": "The Friend's House is Here",
-        "startTime": "2026-12-14T20:30:00-08:00"
       },
       {
-        "title": "La Gradiva",
-        "startTime": "2026-12-27T16:50:00-08:00"
+        "title": "New People: Tokyo Godfathers",
+        "startTime": "2026-12-20T13:45:00-08:00"
       }
     ],
+    "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,

@@ -267,17 +267,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Josephine",
-    "startTime": "2026-12-08T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
-    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-08T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261208-1800",
     "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Josephine",
+    "startTime": "2026-12-08T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261208-1800",
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -400,17 +400,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "The Friend’s House Is Here",
-    "startTime": "2026-12-12T15:10:00-08:00",
-    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261212-1510",
-    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-12T15:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261212-1510",
     "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The Friend’s House Is Here",
+    "startTime": "2026-12-12T15:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261212-1510",
+    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
   },
   {
     "theater": "Roxie",
@@ -449,17 +449,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "La Bola Negra",
-    "startTime": "2026-12-12T20:25:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261212-2025",
-    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur",
     "startTime": "2026-12-12T20:25:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261212-2025",
     "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Bola Negra",
+    "startTime": "2026-12-12T20:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261212-2025",
+    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
   },
   {
     "theater": "Roxie",
@@ -512,6 +512,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-13T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261213-2010",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "The History of Concrete",
     "startTime": "2026-12-13T20:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-history-of-concrete/#showtimes-20261213-2010",
@@ -533,6 +540,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "The Friend’s House Is Here",
+    "startTime": "2026-12-14T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261214-2030",
+    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Nuisance Bear",
     "startTime": "2026-12-15T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261215-1800",
@@ -547,13 +561,6 @@
   },
   {
     "theater": "Roxie",
-    "title": "Bitter Christmas",
-    "startTime": "2026-12-15T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261215-2000",
-    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
     "startTime": "2026-12-15T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261215-2000",
@@ -562,8 +569,8 @@
   {
     "theater": "Roxie",
     "title": "Bitter Christmas",
-    "startTime": "2026-12-16T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261216-1800",
+    "startTime": "2026-12-15T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261215-2000",
     "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
   },
   {
@@ -572,6 +579,13 @@
     "startTime": "2026-12-16T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261216-1800",
     "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-16T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261216-1800",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
   },
   {
     "theater": "Roxie",
@@ -617,10 +631,24 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: In the Mood for Love",
+    "startTime": "2026-12-17T20:35:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-in-the-mood-for-love/#showtimes-20261217-2035",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Hong Kong, 1962: Chow Mo-wan (Tony Leung Chiu-wai) […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-18T17:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261218-1745",
     "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Tokyo Godfathers",
+    "startTime": "2026-12-18T18:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-tokyo-godfathers/#showtimes-20261218-1820",
+    "synopsis": "Tokyo Godfathers, the acclaimed holiday classic from master director Satoshi Kon (Paprika, Perfect Blue). In modern-day Tokyo, three homeless people’s lives are changed forever when they […]"
   },
   {
     "theater": "Roxie",
@@ -687,6 +715,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: Tokyo Godfathers",
+    "startTime": "2026-12-20T13:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-tokyo-godfathers/#showtimes-20261220-1345",
+    "synopsis": "Tokyo Godfathers, the acclaimed holiday classic from master director Satoshi Kon (Paprika, Perfect Blue). In modern-day Tokyo, three homeless people’s lives are changed forever when they […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Straight Circle",
     "startTime": "2026-12-20T17:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
@@ -697,7 +732,7 @@
     "title": "Carol",
     "startTime": "2026-12-21T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/carol/#showtimes-20261221-1800",
-    "synopsis": "Presented by OUTlook and Frameline Dubbed “SF’s hottest new holiday tradition” by the San Francisco Chronicle, Frameline’s fourth annual Carol Day returns to its […]"
+    "synopsis": "Presented by OUTlook and Frameline Before the film, Frameline will host a Cate Blanchett-themed costume contest, so whether you’re sporting Galadriel garb, a Crystal […]"
   },
   {
     "theater": "Roxie",
@@ -747,5 +782,19 @@
     "startTime": "2026-12-27T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/cinema-masala-dilwale-dulhania-le-jayenge/#showtimes-20261227-1300",
     "synopsis": "Audiences will fall in love with the charming Raj (Shah Rukh Khan) and the spirited Simran (Kajol), both Indians raised in the UK, who […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-27T16:50:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261227-1650",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-27T16:50:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261227-1650",
+    "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
   }
 ]
