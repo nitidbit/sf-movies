@@ -295,6 +295,20 @@
   },
   {
     "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-13T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261213-2010",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-26T19:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261226-1920",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "BAVC MediaMaker Fellowship Pitch & Party 2026",
     "startTime": "2026-12-09T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/bavc-mediamaker-fellowship-pitch-party-2026/#showtimes-20261209-1800",
@@ -512,17 +526,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Nuisance Bear",
-    "startTime": "2026-12-13T20:10:00-08:00",
-    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261213-2010",
-    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "The History of Concrete",
     "startTime": "2026-12-13T20:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-history-of-concrete/#showtimes-20261213-2010",
     "synopsis": "Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet. After attending a workshop on how to write […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Josephine",
+    "startTime": "2026-12-13T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/josephine/#showtimes-20261213-2010",
+    "synopsis": "Child actor Mason Reeves, actor Dana Millican, and associate producer Alex Silverman, a childhood friend of director Beth de Araújo, will join us in […]"
   },
   {
     "theater": "Roxie",
@@ -603,17 +617,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Fatherland",
-    "startTime": "2026-12-17T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261217-1800",
-    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "New People: Merry Christmas, Mr. Lawrence",
     "startTime": "2026-12-17T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/#showtimes-20261217-1800",
     "synopsis": "In this captivating, skewed World War II drama from Nagisa Oshima, David Bowie regally embodies Celliers, a British officer interned by the Japanese as […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-17T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261217-1800",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
   },
   {
     "theater": "Roxie",
@@ -642,6 +656,13 @@
     "startTime": "2026-12-18T17:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261218-1745",
     "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zi",
+    "startTime": "2026-12-18T18:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261218-1805",
+    "synopsis": "“Poetic, political, and above all incontrovertibly material.” — The New Yorker The latest feature from Kogonada (Columbus, After Yang), zi is a beguiling meditation […]"
   },
   {
     "theater": "Roxie",
@@ -701,6 +722,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Zi",
+    "startTime": "2026-12-19T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261219-2045",
+    "synopsis": "“Poetic, political, and above all incontrovertibly material.” — The New Yorker The latest feature from Kogonada (Columbus, After Yang), zi is a beguiling meditation […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Arthouse 50: Polyester in Odorama",
     "startTime": "2026-12-19T21:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/arthouse-50-polyester/#showtimes-20261219-2145",
@@ -750,6 +778,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-22T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-23T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261223-1815",
@@ -764,6 +799,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Orlando (35mm)",
+    "startTime": "2026-12-25T18:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20261225-1820",
+    "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-26T15:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261226-1530",
@@ -772,8 +814,8 @@
   {
     "theater": "Roxie",
     "title": "La Gradiva",
-    "startTime": "2026-12-26T19:20:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261226-1920",
+    "startTime": "2026-12-26T19:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261226-1925",
     "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
