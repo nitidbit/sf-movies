@@ -209,6 +209,22 @@
   },
   {
     "theater": "4-Star",
+    "title": "Orfeo",
+    "startTime": "2026-12-13T12:45:00-08:00",
+    "endTime": "2026-12-13T14:00:00-08:00",
+    "sourceUrl": "https://www.4-star-movies.com/calendar-of-events/orfeo-sat-dhlza",
+    "synopsis": "In the classic Greek tragedy, a snake bites Eurydice on her wedding day, and her new husband, Orpheus, travels to the Underworld to bring her back. Virgilio Villoresi's expressionistic adaptation of the tale is based on Dino Buzzati's 1969 Poema a fumetti, one of Italy's first graphic novels. The film is a modern reimagining with an aesthetic untethered from reality: a kaleidoscopic journey through time and place, reflecting on art, love, mystery, eroticism, melancholy, life, and death.For our Annual Pass Members and Loyalty Card Holders: Tickets for this film can be acquired in-person at the Box Office with loyalty cards or our Annual Cinema SF Bay passes on the day of the show while supplies last."
+  },
+  {
+    "theater": "4-Star",
+    "title": "Zi",
+    "startTime": "2026-12-13T15:00:00-08:00",
+    "endTime": "2026-12-13T17:00:00-08:00",
+    "sourceUrl": "https://www.4-star-movies.com/calendar-of-events/zi-sun",
+    "synopsis": "In Hong Kong, a young violinist named Zi (Michelle Mao) struggles with her memory while enigmatic visions of her future self haunt her. She meets a stranger named Elle (Haley Lu Richardson), whom she recognizes from these visions. Together, they spend the day walking Hong Kong’s streets and are soon joined by Min (Jin Ha), a researcher at the local neurology center. As the day turns to night and night turns to dawn, Zi must reconcile the increasingly overlapping realities of her past, present, and future selves. The latest feature from Kogonada, the acclaimed director of After Yang and Columbus, Zi is a beguiling meditation on memory, time, and human connection.For our Annual Pass Members and Loyalty Card Holders: Tickets for this film can be acquired in-person at the Box Office with loyalty cards or our Annual Cinema SF Bay passes on the day of the show while supplies last."
+  },
+  {
+    "theater": "4-Star",
     "title": "LIVE MUSIC: Tracey Nelson (Presented by THROWIN' BO'S)",
     "startTime": "2026-12-13T20:00:00-08:00",
     "endTime": "2026-12-13T23:00:00-08:00",
@@ -381,7 +397,7 @@
   },
   {
     "theater": "4-Star",
-    "title": "Rex: A Dinosaur's Story (Presented by Trash & Treasures)",
+    "title": "Rex: A Dinosaur's Story (Presented by TRASH & TREASURES)",
     "startTime": "2026-12-23T20:00:00-08:00",
     "endTime": "2026-12-23T22:30:00-08:00",
     "sourceUrl": "https://www.4-star-movies.com/calendar-of-events/rex",
@@ -507,7 +523,7 @@
   },
   {
     "theater": "4-Star",
-    "title": "SNOWED IN: Dead Mountaineer's Hotel (Presented by Trash & Treasures)",
+    "title": "SNOWED IN: Dead Mountaineer's Hotel (Presented by TRASH & TREASURES)",
     "startTime": "2026-12-30T19:30:00-08:00",
     "endTime": "2026-12-30T21:00:00-08:00",
     "sourceUrl": "https://www.4-star-movies.com/calendar-of-events/dead-mountaineers-hotel",

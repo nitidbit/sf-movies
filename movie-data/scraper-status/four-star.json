@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-08T13:40:09.770Z",
+  "generatedAt": "2026-12-09T13:42:41.820Z",
   "status": "discrepancies",
   "report": {
-    "matched": 35,
+    "matched": 39,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -21,6 +21,11 @@
         "startTime": "2026-12-18T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
+      },
+      {
+        "startTime": "2027-02-28T19:00:00-08:00",
+        "ourTitle": "LIVE MUSIC: The Breathing Room, Dust Collector, Frank Liptak (Presented by THE LONG ROAD SOCIETY)",
+        "scenefTitle": "LIVE MUSIC: Breathing Room, Dust Collector & more"
       }
     ],
     "oursOnly": [
@@ -83,12 +88,24 @@
       {
         "title": "LIVE MUSIC: BB Wisely (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-27T20:00:00-08:00"
+      },
+      {
+        "title": "COMEDY: Erik Martini",
+        "startTime": "2027-01-30T19:30:00-08:00"
+      },
+      {
+        "title": "LIVE MUSIC: Storefront Church (Presented by THROWIN' BO'S)",
+        "startTime": "2027-02-19T20:00:00-08:00"
       }
     ],
     "scenefOnly": [
       {
         "title": "The Thin Man",
         "startTime": "2026-12-09T19:00:00-08:00"
+      },
+      {
+        "title": "COMEDY: Erik Martini",
+        "startTime": "2027-01-30T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
