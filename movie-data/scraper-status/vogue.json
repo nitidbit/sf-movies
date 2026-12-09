@@ -1,10 +1,10 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2026-12-08T13:28:41.700Z",
+  "generatedAt": "2026-12-09T13:32:55.251Z",
   "status": "discrepancies",
   "report": {
-    "matched": 37,
+    "matched": 36,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,12 +14,84 @@
       },
       {
         "startTime": "2026-12-31T21:00:00-08:00",
-        "ourTitle": "A Very Purple New Year's Eve (Purple Rain + Sign \"☮\" the Times): Doors at 9 PM/First Film at 10 PM (Copy)",
+        "ourTitle": "A Very Purple New Year's Eve (Purple Rain + Sign \"☮\" the Times): Doors at 9 PM/First Film at 10 PM",
         "scenefTitle": "Purple NYE With PURPLE RAIN And Sign \"O\" The Times"
       }
     ],
     "oursOnly": [],
     "scenefOnly": [
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-24T14:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-24T17:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-24T19:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-25T14:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-25T17:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-25T19:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-26T14:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-26T17:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-26T19:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-27T14:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-27T17:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-27T19:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-28T16:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-30T14:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-30T17:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-30T19:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-31T16:00:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2026-12-31T18:30:00-08:00"
+      },
       {
         "title": "Mostly British Pass",
         "startTime": "2027-02-25T23:00:00-08:00"
