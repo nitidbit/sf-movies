@@ -1169,6 +1169,78 @@
   },
   {
     "theater": "Alamo",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-17T12:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/89b403e02768",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-17T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/efc3cbd774cb",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-17T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/838c7dabf5e9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-18T10:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/88090149da69",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-19T10:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/02d01914a619",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-19T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5918c04e497e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-26T20:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5a7a5948cb20",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-27T17:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c72efee783dd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-27T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5a37263db7c7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
     "title": "Bitter Christmas",
     "startTime": "2026-12-09T11:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/661dda6f380d",
@@ -1697,6 +1769,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Spiral",
+    "startTime": "2026-12-12T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e81b16982bb1",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "On a stormy night in Rome, Anna arrives at her daughter Alice’s apartment with a devastating confession: their entire family history is built on a lie. Twenty years earlier, after a horrific accident that nearly cost Alice her leg, Anna claims she made a pact with a mysterious Stranger to save her. But the miracle came at a price. What she believed was a single desperate bargain has in fact unleashed a spiraling chain reaction — a domino effect of increasingly dark events that have haunted their lives ever since. Now, the Stranger has come to collect. And Anna is convinced that only Alice can break the spiral and set things right. But at what cost?"
+  },
+  {
+    "theater": "Alamo",
     "title": "All of a Sudden",
     "startTime": "2026-12-12T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/b0fa8e3d11ef",
@@ -2073,6 +2153,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Spiral",
+    "startTime": "2026-12-15T15:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d38da0ef3238",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "On a stormy night in Rome, Anna arrives at her daughter Alice’s apartment with a devastating confession: their entire family history is built on a lie. Twenty years earlier, after a horrific accident that nearly cost Alice her leg, Anna claims she made a pact with a mysterious Stranger to save her. But the miracle came at a price. What she believed was a single desperate bargain has in fact unleashed a spiraling chain reaction — a domino effect of increasingly dark events that have haunted their lives ever since. Now, the Stranger has come to collect. And Anna is convinced that only Alice can break the spiral and set things right. But at what cost?"
+  },
+  {
+    "theater": "Alamo",
     "title": "Dune: Part Three",
     "startTime": "2026-12-15T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/7b5e65c60672",
@@ -2257,11 +2345,11 @@
   },
   {
     "theater": "Alamo",
-    "title": "All of a Sudden",
-    "startTime": "2026-12-17T12:40:00-08:00",
-    "sourceUrl": "https://scenef.com/go/89b403e02768",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "startTime": "2026-12-17T13:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d095d26d9b40",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible."
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
   },
   {
     "theater": "Alamo",
@@ -2289,19 +2377,19 @@
   },
   {
     "theater": "Alamo",
-    "title": "Dune: Part Three",
-    "startTime": "2026-12-17T21:30:00-08:00",
-    "sourceUrl": "https://scenef.com/go/efc3cbd774cb",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-17T21:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/91c5b25fc654",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "startTime": "2026-12-17T21:30:00-08:00",
-    "sourceUrl": "https://scenef.com/go/838c7dabf5e9",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-17T21:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c139e51639bf",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
+    "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible."
   },
   {
     "theater": "Alamo",
@@ -2329,11 +2417,11 @@
   },
   {
     "theater": "Alamo",
-    "title": "Dune: Part Three",
+    "title": "Avengers: Doomsday",
     "startTime": "2026-12-18T10:50:00-08:00",
-    "sourceUrl": "https://scenef.com/go/88090149da69",
+    "sourceUrl": "https://scenef.com/go/4fe0b2963ec3",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -2418,6 +2506,14 @@
   {
     "theater": "Alamo",
     "title": "Avengers: Doomsday",
+    "startTime": "2026-12-19T09:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4a33bfe89313",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
     "startTime": "2026-12-19T10:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/bc08fa17ac2d",
     "attribution": "Showtimes via SceneF.com",
@@ -2425,11 +2521,11 @@
   },
   {
     "theater": "Alamo",
-    "title": "Dune: Part Three",
+    "title": "Avengers: Doomsday",
     "startTime": "2026-12-19T10:50:00-08:00",
-    "sourceUrl": "https://scenef.com/go/02d01914a619",
+    "sourceUrl": "https://scenef.com/go/5f4cf4a53fed",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -2438,6 +2534,14 @@
     "sourceUrl": "https://scenef.com/go/cf524a70cdb6",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-19T13:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/845c44642bb3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -2460,6 +2564,14 @@
     "title": "Avengers: Doomsday",
     "startTime": "2026-12-19T14:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/3ffdb822618e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-19T17:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c646e1994e45",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
@@ -2498,18 +2610,18 @@
   {
     "theater": "Alamo",
     "title": "Dune: Part Three",
-    "startTime": "2026-12-19T21:50:00-08:00",
-    "sourceUrl": "https://scenef.com/go/5918c04e497e",
+    "startTime": "2026-12-19T22:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e79e2b1e961e",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
   },
   {
     "theater": "Alamo",
-    "title": "Dune: Part Three",
-    "startTime": "2026-12-19T22:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/e79e2b1e961e",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-20T09:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5cc59acc555a",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -2538,6 +2650,14 @@
   {
     "theater": "Alamo",
     "title": "Dune: Part Three",
+    "startTime": "2026-12-20T13:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/22bbe11a4eb6",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
     "startTime": "2026-12-20T14:10:00-08:00",
     "sourceUrl": "https://scenef.com/go/7496daaa927f",
     "attribution": "Showtimes via SceneF.com",
@@ -2556,6 +2676,14 @@
     "title": "Avengers: Doomsday",
     "startTime": "2026-12-20T14:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/75848fdd6799",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-20T17:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/782c84bc5a2e",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
@@ -2889,6 +3017,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-25T10:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b5665108aa5d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
     "title": "Dune: Part Three",
     "startTime": "2026-12-25T11:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/0bf4f693434d",
@@ -3074,6 +3210,14 @@
   {
     "theater": "Alamo",
     "title": "Werwulf",
+    "startTime": "2026-12-26T17:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/afcfc197b44e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
     "startTime": "2026-12-26T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/aee1710a1c29",
     "attribution": "Showtimes via SceneF.com",
@@ -3098,8 +3242,8 @@
   {
     "theater": "Alamo",
     "title": "Avengers: Doomsday",
-    "startTime": "2026-12-26T20:30:00-08:00",
-    "sourceUrl": "https://scenef.com/go/5a7a5948cb20",
+    "startTime": "2026-12-26T20:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d90a84a54128",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
@@ -3194,8 +3338,16 @@
   {
     "theater": "Alamo",
     "title": "Avengers: Doomsday",
-    "startTime": "2026-12-27T17:45:00-08:00",
-    "sourceUrl": "https://scenef.com/go/c72efee783dd",
+    "startTime": "2026-12-27T17:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/82e684a05a64",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-27T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e7318968914a",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
@@ -3218,8 +3370,8 @@
   {
     "theater": "Alamo",
     "title": "Avengers: Doomsday",
-    "startTime": "2026-12-27T21:30:00-08:00",
-    "sourceUrl": "https://scenef.com/go/5a37263db7c7",
+    "startTime": "2026-12-27T21:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/ec335480797f",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
@@ -3241,11 +3393,99 @@
   },
   {
     "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-27T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/578212e34da8",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-28T10:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c56275a7b387",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-28T11:25:00-08:00",
+    "sourceUrl": "https://scenef.com/go/13703cf60060",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T11:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1ef18587468f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T11:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e8631aa1c926",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T14:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2738f38e257b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T14:25:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e5977628df1b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-28T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f300b459d36a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-28T15:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5c71c29d951a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-28T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0c6ca50a0a35",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
     "title": "Werwulf",
     "startTime": "2026-12-28T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/55e5b3fc7b2d",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/5af8d6a05784",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
   },
   {
     "theater": "Alamo",
@@ -3257,11 +3497,123 @@
   },
   {
     "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-28T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/adf5df1dbcc0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
     "title": "Werwulf",
     "startTime": "2026-12-28T21:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/f32221521095",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-28T21:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2f0c9ae9fd19",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-28T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/86bb0262961c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-29T10:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/bba0a3b9739c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-29T11:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8abbfda6d4ba",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-29T11:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9232538327b7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-29T12:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/76d6ac3603ad",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-29T14:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/97b243cead36",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-29T14:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/aa349ee02e60",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-29T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b94f0a0411d3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-29T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/ccd3b772d4a4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f49a7382ed8b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-29T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9c5e9624d11d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-29T18:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0f714a059e12",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -3273,11 +3625,163 @@
   },
   {
     "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-29T21:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a2013ed38d79",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-29T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1a2f67e138ff",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-29T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/43059f299069",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-29T22:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7e58a5b8651f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T10:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/6a806bb461d9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T11:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/dd34270b5d16",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T11:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3cc47583a55c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-30T12:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9403521fe634",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T14:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a6284e8f0561",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0c831bc11e61",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-30T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a71d4e62a109",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T15:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/49e1520b25a2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-30T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/adc257842ad7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0fd8e7a166a3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T18:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/43e741526ca5",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
     "title": "When Harry Met Sally...",
     "startTime": "2026-12-30T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/3ba012e5fad8",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-30T21:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0240a9b5d597",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A harrowing tale of devotion, damnation and the devil within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9043b289a072",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-30T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4b2e058ab804",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7131d3e33d5b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
