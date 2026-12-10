@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-09T13:51:56.451Z",
+  "generatedAt": "2026-12-10T13:52:08.074Z",
   "status": "discrepancies",
   "report": {
-    "matched": 62,
+    "matched": 60,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,10 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "BAVC MediaMaker Fellowship Pitch & Party 2026",
-        "startTime": "2026-12-09T18:00:00-08:00"
-      },
       {
         "title": "New People: In the Mood for Love",
         "startTime": "2026-12-10T18:10:00-08:00"
@@ -59,6 +55,10 @@
         "startTime": "2026-12-18T18:20:00-08:00"
       },
       {
+        "title": "New People: Tampopo",
+        "startTime": "2026-12-18T20:30:00-08:00"
+      },
+      {
         "title": "Paran",
         "startTime": "2026-12-19T11:45:00-08:00"
       },
@@ -77,9 +77,26 @@
       {
         "title": "New People: Tokyo Godfathers",
         "startTime": "2026-12-20T13:45:00-08:00"
+      },
+      {
+        "title": "New People: Tokyo Godfathers",
+        "startTime": "2026-12-20T16:00:00-08:00"
+      },
+      {
+        "title": "All of a Sudden",
+        "startTime": "2026-12-27T16:50:00-08:00"
       }
     ],
-    "scenefOnly": [],
+    "scenefOnly": [
+      {
+        "title": "The Great Silence",
+        "startTime": "2026-12-26T22:30:00-08:00"
+      },
+      {
+        "title": "All of a Sudden",
+        "startTime": "2026-12-27T13:00:00-08:00"
+      }
+    ],
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 3,

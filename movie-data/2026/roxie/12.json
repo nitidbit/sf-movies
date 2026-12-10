@@ -337,6 +337,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Zi",
+    "startTime": "2026-12-19T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261219-2045",
+    "synopsis": "“Poetic, political, and above all incontrovertibly material.” — The New Yorker The latest feature from Kogonada (Columbus, After Yang), zi is a beguiling meditation […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "NAZA",
     "startTime": "2026-12-10T16:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/naza/#showtimes-20261210-1600",
@@ -673,6 +680,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: Tampopo",
+    "startTime": "2026-12-18T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-tampopo/#showtimes-20261218-2030",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Tampopo is Juzo Itami’s rapturous “ramen western”. The […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Ken Russell’s The Devils (4K Restoration)",
     "startTime": "2026-12-18T21:35:00-08:00",
     "sourceUrl": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/#showtimes-20261218-2135",
@@ -722,9 +736,16 @@
   },
   {
     "theater": "Roxie",
+    "title": "End of the Century: The Story of the Ramones (4K Restoration)",
+    "startTime": "2026-12-19T18:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/#showtimes-20261219-1810",
+    "synopsis": "In 1974, the New York City music scene was shocked into consciousness by the violently new and raw sound of a band of misfits […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Zi",
-    "startTime": "2026-12-19T20:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261219-2045",
+    "startTime": "2026-12-19T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261219-2030",
     "synopsis": "“Poetic, political, and above all incontrovertibly material.” — The New Yorker The latest feature from Kogonada (Columbus, After Yang), zi is a beguiling meditation […]"
   },
   {
@@ -746,6 +767,13 @@
     "title": "New People: Tokyo Godfathers",
     "startTime": "2026-12-20T13:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-tokyo-godfathers/#showtimes-20261220-1345",
+    "synopsis": "Tokyo Godfathers, the acclaimed holiday classic from master director Satoshi Kon (Paprika, Perfect Blue). In modern-day Tokyo, three homeless people’s lives are changed forever when they […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Tokyo Godfathers",
+    "startTime": "2026-12-20T16:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-tokyo-godfathers/#showtimes-20261220-1600",
     "synopsis": "Tokyo Godfathers, the acclaimed holiday classic from master director Satoshi Kon (Paprika, Perfect Blue). In modern-day Tokyo, three homeless people’s lives are changed forever when they […]"
   },
   {
