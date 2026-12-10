@@ -1,7 +1,7 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-09T13:42:41.820Z",
+  "generatedAt": "2026-12-10T13:43:37.456Z",
   "status": "discrepancies",
   "report": {
     "matched": 39,
@@ -29,10 +29,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man (Hosted by Adam Bergeron)",
-        "startTime": "2026-12-09T18:00:00-08:00"
-      },
       {
         "title": "Stop-motion Holiday Specials",
         "startTime": "2026-12-12T10:00:00-08:00"
@@ -100,17 +96,13 @@
     ],
     "scenefOnly": [
       {
-        "title": "The Thin Man",
-        "startTime": "2026-12-09T19:00:00-08:00"
-      },
-      {
         "title": "COMEDY: Erik Martini",
         "startTime": "2027-01-30T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 4,
+      "ours": 5,
       "scenef": 0
     }
   }
