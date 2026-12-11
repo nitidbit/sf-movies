@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-10T13:52:08.074Z",
+  "generatedAt": "2026-12-11T13:51:39.167Z",
   "status": "discrepancies",
   "report": {
-    "matched": 60,
+    "matched": 55,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,14 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: In the Mood for Love",
-        "startTime": "2026-12-10T18:10:00-08:00"
-      },
-      {
-        "title": "New People: Tampopo",
-        "startTime": "2026-12-10T20:20:00-08:00"
-      },
       {
         "title": "New People: threeASFOUR: FULL CIRCLE",
         "startTime": "2026-12-12T16:00:00-08:00"
@@ -84,17 +76,29 @@
       },
       {
         "title": "All of a Sudden",
+        "startTime": "2026-12-27T13:00:00-08:00"
+      },
+      {
+        "title": "La Gradiva",
         "startTime": "2026-12-27T16:50:00-08:00"
       }
     ],
     "scenefOnly": [
       {
-        "title": "The Great Silence",
-        "startTime": "2026-12-26T22:30:00-08:00"
+        "title": "Raise the Red Lantern",
+        "startTime": "2026-12-19T13:00:00-08:00"
+      },
+      {
+        "title": "Fatherland",
+        "startTime": "2026-12-19T15:40:00-08:00"
+      },
+      {
+        "title": "Minotaur",
+        "startTime": "2026-12-19T17:35:00-08:00"
       },
       {
         "title": "All of a Sudden",
-        "startTime": "2026-12-27T13:00:00-08:00"
+        "startTime": "2026-12-30T18:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
