@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-11T13:43:02.652Z",
+  "generatedAt": "2026-12-12T13:40:22.655Z",
   "status": "discrepancies",
   "report": {
     "matched": 38,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-11T19:30:00-08:00",
-        "ourTitle": "An Evening with JD Slater (Presented by DARK ENTRIES)",
-        "scenefTitle": "Dark Entries presents: An Evening with JD Slater"
-      },
       {
         "startTime": "2026-12-17T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Solo), R.E. Seraphin",
@@ -102,7 +97,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 4,
+      "ours": 5,
       "scenef": 0
     }
   }
