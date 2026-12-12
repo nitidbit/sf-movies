@@ -49,6 +49,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "SEGA's Stranger Than Heaven",
+    "startTime": "2027-01-05T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/c4c3b4603d2a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A free premiere event for SEGA's next big game"
+  },
+  {
+    "theater": "Alamo",
     "title": "Tourist Trap",
     "startTime": "2027-01-05T21:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/a25dacf55d9c",
@@ -161,11 +169,35 @@
   },
   {
     "theater": "Alamo",
+    "title": "Cowboy Bebop: The Movie",
+    "startTime": "2027-01-18T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e589a937d3f6",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Cowboy Bebop: The Movie",
+    "startTime": "2027-01-19T15:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/766fc957c35d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him."
+  },
+  {
+    "theater": "Alamo",
     "title": "Dog of God",
     "startTime": "2027-01-19T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/62a10df954ce",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "In a 17th century Swedish Livonian village, constant rain and drunkenness prevail. When a stolen relic sparks witchcraft accusations, an 80-year-old self-proclaimed werewolf named the Dog of God arrives with a mysterious gift: The Devil’s Balls."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Cowboy Bebop: The Movie",
+    "startTime": "2027-01-20T15:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/31e3675aad8d",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him."
   },
   {
     "theater": "Alamo",
@@ -177,6 +209,22 @@
   },
   {
     "theater": "Alamo",
+    "title": "35mm: THX 1138",
+    "startTime": "2027-01-21T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7e8edb69697e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The original cut in 35mm of George Lucas' first foray into Science Fiction!"
+  },
+  {
+    "theater": "Alamo",
+    "title": "Alien",
+    "startTime": "2027-01-22T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7f8c4b40475f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed."
+  },
+  {
+    "theater": "Alamo",
     "title": "Green Room",
     "startTime": "2027-01-22T21:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/4fed5b9e0110",
@@ -185,11 +233,35 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Driver",
+    "startTime": "2027-01-24T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e8605da3c183",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The Driver specializes in driving getaway cars for robberies. His exceptional talent has prevented him from being caught yet. After another successful flight from the police a self-assured detective makes it his primary goal to catch the Driver. He promises pardons to a gang if they help to convict him in a set-up robbery. The Driver seeks help from The Player to mislead the detective."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Green Knight",
     "startTime": "2027-01-24T18:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/d96c652e60c6",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "An epic fantasy adventure based on the timeless Arthurian legend, The Green Knight tells the story of Sir Gawain, King Arthur's reckless and headstrong nephew, who embarks on a daring quest to confront the eponymous Green Knight, a gigantic emerald-skinned stranger and tester of men."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Alien",
+    "startTime": "2027-01-26T18:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/422170905204",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Bad Things",
+    "startTime": "2027-01-26T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/80649b03e388",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A weekend getaway for a few friends at a snowy hotel becomes a psychological tailspin and bloody nightmare."
   },
   {
     "theater": "Alamo",
@@ -206,5 +278,29 @@
     "sourceUrl": "https://scenef.com/go/698d03312a8b",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The History of Concrete",
+    "startTime": "2027-01-30T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/692585420080",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Red Heat",
+    "startTime": "2027-01-31T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a9ed0f828dff",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A tough Russian policeman is forced to partner up with a cocky Chicago police detective when he is sent to Chicago to apprehend a Georgian drug lord who killed his partner and fled the country."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Johnny Handsome",
+    "startTime": "2027-01-31T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3e02e7dd2a0c",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A career criminal who has been deformed since birth is given a new face by a kindly doctor and paroled from prison. It appears that he has gone straight, but he is really planning his revenge on the man who killed his mentor and sent him to prison."
   }
 ]
