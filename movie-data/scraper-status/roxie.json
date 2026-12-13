@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-12T13:51:38.241Z",
+  "generatedAt": "2026-12-13T13:51:27.975Z",
   "status": "discrepancies",
   "report": {
-    "matched": 52,
+    "matched": 45,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,18 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: threeASFOUR: FULL CIRCLE",
-        "startTime": "2026-12-12T16:00:00-08:00"
-      },
-      {
-        "title": "Floating Features: National Lampoon’s Christmas Vacation",
-        "startTime": "2026-12-12T18:30:00-08:00"
-      },
-      {
-        "title": "New People: Rex: A Dinosaur’s Story",
-        "startTime": "2026-12-12T18:40:00-08:00"
-      },
       {
         "title": "New People: Rex: A Dinosaur’s Story",
         "startTime": "2026-12-13T13:00:00-08:00"
