@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-12T13:40:22.655Z",
+  "generatedAt": "2026-12-13T13:40:07.649Z",
   "status": "discrepancies",
   "report": {
-    "matched": 38,
+    "matched": 36,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -18,20 +18,17 @@
         "scenefTitle": "LIVE MUSIC: Country Risque, Samantha Henson & more"
       },
       {
+        "startTime": "2027-01-02T20:00:00-08:00",
+        "ourTitle": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
+        "scenefTitle": "LIVE MUSIC: her devotion, Mox, Crosswords"
+      },
+      {
         "startTime": "2027-02-28T19:00:00-08:00",
         "ourTitle": "LIVE MUSIC: The Breathing Room, Dust Collector, Frank Liptak (Presented by THE LONG ROAD SOCIETY)",
         "scenefTitle": "LIVE MUSIC: Breathing Room, Dust Collector & more"
       }
     ],
     "oursOnly": [
-      {
-        "title": "Stop-motion Holiday Specials",
-        "startTime": "2026-12-12T10:00:00-08:00"
-      },
-      {
-        "title": "LIVE MUSIC: June McDoom, Eliana Glass (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-12T20:00:00-08:00"
-      },
       {
         "title": "Stop-motion Holiday Specials",
         "startTime": "2026-12-13T10:00:00-08:00"
