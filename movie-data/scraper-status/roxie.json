@@ -1,27 +1,13 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-13T13:51:27.975Z",
+  "generatedAt": "2026-12-14T13:51:37.385Z",
   "status": "discrepancies",
   "report": {
-    "matched": 45,
+    "matched": 39,
     "timeMismatches": [],
-    "titleMismatches": [
-      {
-        "startTime": "2026-12-13T12:00:00-08:00",
-        "ourTitle": "14th Annual Festival of the Moving Image",
-        "scenefTitle": "14th Festival of the Moving Image"
-      }
-    ],
+    "titleMismatches": [],
     "oursOnly": [
-      {
-        "title": "New People: Rex: A Dinosaur’s Story",
-        "startTime": "2026-12-13T13:00:00-08:00"
-      },
-      {
-        "title": "New People: Merry Christmas, Mr. Lawrence",
-        "startTime": "2026-12-13T15:20:00-08:00"
-      },
       {
         "title": "New People: Merry Christmas, Mr. Lawrence",
         "startTime": "2026-12-17T18:00:00-08:00"
