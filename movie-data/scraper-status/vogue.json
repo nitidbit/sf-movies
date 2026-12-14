@@ -1,10 +1,10 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2026-12-13T13:29:35.815Z",
+  "generatedAt": "2026-12-14T13:33:53.196Z",
   "status": "discrepancies",
   "report": {
-    "matched": 42,
+    "matched": 39,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -79,7 +79,7 @@
     ],
     "collapsedDuplicates": 1,
     "excluded": {
-      "ours": 1,
+      "ours": 4,
       "scenef": 0
     }
   }
