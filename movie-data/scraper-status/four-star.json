@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-13T13:40:07.649Z",
+  "generatedAt": "2026-12-14T13:43:32.946Z",
   "status": "discrepancies",
   "report": {
-    "matched": 36,
+    "matched": 34,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -29,14 +29,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "Stop-motion Holiday Specials",
-        "startTime": "2026-12-13T10:00:00-08:00"
-      },
-      {
-        "title": "LIVE MUSIC: Tracey Nelson (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-13T20:00:00-08:00"
-      },
       {
         "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
         "startTime": "2026-12-16T20:00:00-08:00"
@@ -94,7 +86,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 5,
+      "ours": 6,
       "scenef": 0
     }
   }
