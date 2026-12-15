@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-14T13:27:37.339Z",
+  "generatedAt": "2026-12-15T13:26:32.070Z",
   "status": "discrepancies",
   "report": {
-    "matched": 71,
+    "matched": 72,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -123,12 +123,20 @@
       {
         "title": "The Debut",
         "startTime": "2027-01-06T18:30:00-08:00"
+      },
+      {
+        "title": "The Debut",
+        "startTime": "2027-01-07T17:00:00-08:00"
+      },
+      {
+        "title": "Werwulf",
+        "startTime": "2027-01-07T19:30:00-08:00"
       }
     ],
     "collapsedDuplicates": 1,
     "excluded": {
-      "ours": 0,
-      "scenef": 2
+      "ours": 2,
+      "scenef": 0
     }
   }
 }

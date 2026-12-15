@@ -1,10 +1,34 @@
 [
   {
     "theater": "Balboa",
+    "title": "The Room",
+    "startTime": "2027-01-02T23:00:00-08:00",
+    "endTime": "2027-01-03T00:55:00-08:00",
+    "sourceUrl": "https://www.balboamovies.com/calendar-of-events/the-room-january-2",
+    "synopsis": "Johnny is a successful banker who lives happily in a San Francisco townhouse with his fiancée, Lisa. One day, inexplicably, she gets bored of him and decides to seduce Johnny's best friend, Mark. From there, nothing will be the same again.This film can be used with loyalty cards or our 2026 annual CinemaSFBay passesSaturday, January 2"
+  },
+  {
+    "theater": "Balboa",
     "title": "The Last Dive",
     "startTime": "2027-01-06T19:00:00-08:00",
     "endTime": "2027-01-06T21:15:00-08:00",
     "sourceUrl": "https://www.balboamovies.com/calendar-of-events/the-last-dive-january-6",
     "synopsis": "Filmmaker Cody Sheey will be in person for a Q&A after the screening THE LAST DIVE is a documentary from Emmy Award-winning director Cody Sheehy and writer Mark Monroe, whose credits include the Academy Award-winning documentaries Icarus and The Cove, as well as Fantastic Fungi. Winner of Best Cinematography at the Tribeca Film Festival.Terry is a legendary figure in Baja, Mexico, an American veteran who has spent decades living on (and in) the water. Once a man burdened by a troubled past, Terry had his life transformed by an unlikely friendship with Willy, a 22-foot oceanic manta ray. For nearly two decades, Willy would slap his wings against the hull of Terry's sailboat to signal their next dive, and together they explored the ocean's depths: an extraordinary bond that turned Terry into an unexpected conservationist.Now in his 80s, Terry embarks on one final journey to a remote island in hopes of reuniting with his old friend. But he's also searching for something deeper: peace, closure, and a chance to say goodbye.THE LAST DIVE is a cinematic experience not to be missed.This film can be used with loyalty cards or our 2027 annual CinemaSFBay passesWednesday, January 6"
+  },
+  {
+    "theater": "Balboa",
+    "title": "Possible Love",
+    "startTime": "2027-01-13T19:00:00-08:00",
+    "endTime": "2027-01-13T22:00:00-08:00",
+    "sourceUrl": "https://www.balboamovies.com/calendar-of-events/possible-love-january-13",
+    "synopsis": "Possible Love follows the intertwined relationship of two married couples facing different paths and hidden desires. Mi-ok (Jeon Do-yeon) lives quietly with her laid-off husband Ho-seok (Sul Kyung-gu) and their young son Cheol until a funeral brings them into the orbit of Ye-ji (Cho Yeo-jeong), a documentary filmmaker chronicling laid-off workers, and her husband Sang-woo (Zo In-sung) — a couple whose affluent lifestyle stands in sharp contrast to their own. When Mi-ok agrees to be filmed, she grows close to Ye-ji, and finds herself uneasily drawn to the unreadable Sang-woo. As their worlds collide, fractures begin to appear in their daily existence. Marking his first release in eight years, highly acclaimed director Lee Chang-dong (Burning, Poetry, Secret Sunshine) brings his signature nuance to Possible Love, capturing shifting emotions, conflicts, and contrasting outlooks that shape these relationships.This film can be used with loyalty cards or our 2027 annual CinemaSFBay passesWedneSDAY, JANUARY 13"
+  },
+  {
+    "theater": "Balboa",
+    "title": "The Super Shangri-La Show",
+    "startTime": "2027-01-20T19:00:00-08:00",
+    "endTime": "2027-01-20T21:15:00-08:00",
+    "sourceUrl": "https://www.balboamovies.com/calendar-of-events/super-shangri-la-show-january-20",
+    "synopsis": "Strange movies presented by Kai Wada Roath at the haunted & historic Balboa theater in San Francisco!This film can be used with loyalty cards or our 2026 annual CinemaSFBay passesWEDNESDAY, January 20"
   }
 ]
