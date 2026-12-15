@@ -41,11 +41,35 @@
   },
   {
     "theater": "Alamo",
+    "title": "Best in Show",
+    "startTime": "2027-01-03T16:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b27c3ae109f6",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Perfect Blue",
+    "startTime": "2027-01-03T18:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e9275b5b58d0",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Warriors",
     "startTime": "2027-01-04T18:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/a8421527c8ac",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Prominent gang leader Cyrus calls a meeting of New York's gangs to set aside their turf wars and take over the city. At the meeting, a rival leader kills Cyrus, but a Coney Island gang called the Warriors is wrongly blamed for Cyrus' death. Before you know it, the cops and every gangbanger in town is hot on the Warriors' trail."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Perfect Blue",
+    "startTime": "2027-01-04T21:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/acab3654ad27",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
   },
   {
     "theater": "Alamo",
@@ -137,6 +161,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Society",
+    "startTime": "2027-01-12T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f23e2f754d55",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Bill Whitney is worried that he is different to his sister and parents. They mix with other upper-class people while Bill is more down to earth. Even his girlfriend seems a bit odd. All is revealed when Bill returns home to find a party in full swing."
+  },
+  {
+    "theater": "Alamo",
     "title": "Pulse",
     "startTime": "2027-01-12T21:20:00-08:00",
     "sourceUrl": "https://scenef.com/go/d9fbcbbf4055",
@@ -161,11 +193,35 @@
   },
   {
     "theater": "Alamo",
+    "title": "Jurassic Park",
+    "startTime": "2027-01-16T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f5a4bfbccdfd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Long Riders",
     "startTime": "2027-01-17T16:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/616e093f5d49",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "The origins, exploits and the ultimate fate of the James gang is told in a sympathetic portrayal of the bank robbers made up of brothers who begin their legendary bank raids because of revenge."
+  },
+  {
+    "theater": "Alamo",
+    "title": "SAD GIRL CINEMA CLUB: ANNA KARENINA (2012)",
+    "startTime": "2027-01-17T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e1a8b5242e88",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A literary classic from iconic period piece duo Joe Wright & Keira Knightley"
+  },
+  {
+    "theater": "Alamo",
+    "title": "Steel Magnolias",
+    "startTime": "2027-01-18T15:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a066a030859b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship and welcome her into the fold."
   },
   {
     "theater": "Alamo",
@@ -249,6 +305,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Happy Together",
+    "startTime": "2027-01-25T18:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1cef907e09fe",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A couple travels from Hong Kong to Argentina to revive their relationship but experience turbulence when both men's lives drift in separate directions."
+  },
+  {
+    "theater": "Alamo",
     "title": "Alien",
     "startTime": "2027-01-26T18:50:00-08:00",
     "sourceUrl": "https://scenef.com/go/422170905204",
@@ -262,6 +326,14 @@
     "sourceUrl": "https://scenef.com/go/80649b03e388",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A weekend getaway for a few friends at a snowy hotel becomes a psychological tailspin and bloody nightmare."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Clue",
+    "startTime": "2027-01-27T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3525727a65d1",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises."
   },
   {
     "theater": "Alamo",
