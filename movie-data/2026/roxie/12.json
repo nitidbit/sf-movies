@@ -582,6 +582,20 @@
   },
   {
     "theater": "Roxie",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-27T13:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261227-1300",
+    "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-27T16:50:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261227-1650",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Nuisance Bear",
     "startTime": "2026-12-15T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261215-1800",
@@ -694,6 +708,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-18T20:15:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261218-2015",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "New People: Tampopo",
     "startTime": "2026-12-18T20:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-tampopo/#showtimes-20261218-2030",
@@ -712,6 +733,13 @@
     "startTime": "2026-12-19T11:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/paran/#showtimes-20261219-1145",
     "synopsis": "Paran is a heartfelt family drama about Dharmanath (Neer Shah), who treasures his children as his “essence of life” and dreams of growing old […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2026-12-19T13:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261219-1300",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
   },
   {
     "theater": "Roxie",
@@ -736,10 +764,24 @@
   },
   {
     "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-19T15:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261219-1540",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Floating Features: A Christmas Story",
     "startTime": "2026-12-19T18:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/floating-features-a-christmas-story-1983/#showtimes-20261219-1830",
     "synopsis": "Based on the humorous writings of author Jean Shepherd, this beloved holiday movie follows the wintry exploits of youngster Ralphie Parker (Peter Billingsley), who […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-19T17:35:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261219-1735",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
   },
   {
     "theater": "Roxie",
@@ -764,6 +806,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "NAZA",
+    "startTime": "2026-12-20T12:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/naza/#showtimes-20261220-1240",
+    "synopsis": "NAZA is also playing at NEW PEOPLE In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-20T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261220-1300",
@@ -785,10 +834,45 @@
   },
   {
     "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-20T14:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261220-1430",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-20T17:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261220-1700",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Straight Circle",
     "startTime": "2026-12-20T17:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
-    "synopsis": "Director Oscar Hudson in person for Q&A! A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into […]"
+    "synopsis": "Director Oscar Hudson in person for Q&A moderated by Filmmaker Isaiah Saxon! A pair of enemy soldiers stationed on a remote border in a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Bola Negra",
+    "startTime": "2026-12-20T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261220-2000",
+    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The History of Concrete",
+    "startTime": "2026-12-20T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-history-of-concrete/#showtimes-20261220-2000",
+    "synopsis": "Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet. After attending a workshop on how to write […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The Friend’s House Is Here",
+    "startTime": "2026-12-21T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261221-1800",
+    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
   },
   {
     "theater": "Roxie",
@@ -796,6 +880,13 @@
     "startTime": "2026-12-21T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/carol/#showtimes-20261221-1800",
     "synopsis": "Presented by OUTlook and Frameline Before the film, Frameline will host a Cate Blanchett-themed costume contest, so whether you’re sporting Galadriel garb, a Crystal […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "You Can See Everything",
+    "startTime": "2026-12-21T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/you-can-see-everything/#showtimes-20261221-2010",
+    "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What […]"
   },
   {
     "theater": "Roxie",
@@ -820,10 +911,38 @@
   },
   {
     "theater": "Roxie",
+    "title": "Zi",
+    "startTime": "2026-12-22T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/zi/#showtimes-20261222-2000",
+    "synopsis": "“Poetic, political, and above all incontrovertibly material.” — The New Yorker The latest feature from Kogonada (Columbus, After Yang), zi is a beguiling meditation […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-22T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261222-2000",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-23T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261223-1800",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-23T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261223-1815",
     "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "On the Road (En el Camino)",
+    "startTime": "2026-12-23T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/on-the-road-en-el-camino/#showtimes-20261223-2010",
+    "synopsis": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets ‘Muñeco’, a hard-edged driver […]"
   },
   {
     "theater": "Roxie",
@@ -841,10 +960,38 @@
   },
   {
     "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2026-12-26T12:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20261226-1245",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland",
+    "startTime": "2026-12-26T13:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261226-1330",
+    "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) – actress, writer and […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden",
     "startTime": "2026-12-26T15:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261226-1530",
     "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-26T15:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261226-1530",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-26T17:55:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261226-1755",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
   },
   {
     "theater": "Roxie",
@@ -855,17 +1002,17 @@
   },
   {
     "theater": "Roxie",
+    "title": "La Bola Negra",
+    "startTime": "2026-12-26T20:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261226-2005",
+    "synopsis": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Almost Midnights: The Great Silence",
     "startTime": "2026-12-26T22:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/almost-midnights-the-great-silence/#showtimes-20261226-2230",
     "synopsis": "On an unforgiving, snow-swept frontier, a group of bloodthirsty bounty hunters, led by the vicious Loco (Klaus Kinski) prey on a band of persecuted […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "All of a Sudden",
-    "startTime": "2026-12-27T13:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261227-1300",
-    "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
   },
   {
     "theater": "Roxie",
@@ -876,9 +1023,86 @@
   },
   {
     "theater": "Roxie",
+    "title": "Minotaur",
+    "startTime": "2026-12-27T13:15:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261227-1315",
+    "synopsis": "Winner of the Grand Prix at Cannes, MINOTAUR is the latest from Russian filmmaker Andrey Zvyagintsev (LEVIATHAN, LOVELESS). His riveting, razor-sharp tale of personal, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-27T16:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261227-1610",
+    "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Possible Love",
+    "startTime": "2026-12-27T16:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/possible-love/#showtimes-20261227-1645",
+    "synopsis": "The lives of two married couples from different social strata collide in Lee Chang-dong’s brilliantly unfolding narrative about economic precarity, in which a laid-off […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "La Gradiva",
-    "startTime": "2026-12-27T16:50:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261227-1650",
+    "startTime": "2026-12-27T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261227-2000",
     "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "NAZA",
+    "startTime": "2026-12-27T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/naza/#showtimes-20261227-2000",
+    "synopsis": "NAZA is also playing at NEW PEOPLE In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel’s calculated mass […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-28T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261228-1800",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-28T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261228-1800",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Ken Russell’s The Devils (4K Restoration)",
+    "startTime": "2026-12-28T21:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/#showtimes-20261228-2100",
+    "synopsis": "In 17th-century France, Father Urbain Grandier’s protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun’s […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Orlando (35mm)",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20261229-1800",
+    "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-29T20:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261229-2005",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "All of a Sudden",
+    "startTime": "2026-12-30T18:15:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261230-1815",
+    "synopsis": "Co-presented by the Japan Society of Northern California Japan’s Official Selection for Best International Feature Film at the 99th Academy Awards® WINNER, BEST ACTRESS […]"
   }
 ]

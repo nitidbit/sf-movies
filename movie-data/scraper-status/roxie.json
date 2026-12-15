@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-14T13:51:37.385Z",
+  "generatedAt": "2026-12-15T13:51:28.819Z",
   "status": "discrepancies",
   "report": {
-    "matched": 39,
+    "matched": 68,
     "timeMismatches": [],
     "titleMismatches": [],
     "oursOnly": [
@@ -47,32 +47,16 @@
       {
         "title": "New People: Tokyo Godfathers",
         "startTime": "2026-12-20T16:00:00-08:00"
-      },
-      {
-        "title": "All of a Sudden",
-        "startTime": "2026-12-27T13:00:00-08:00"
-      },
-      {
-        "title": "La Gradiva",
-        "startTime": "2026-12-27T16:50:00-08:00"
       }
     ],
     "scenefOnly": [
       {
-        "title": "Raise the Red Lantern",
-        "startTime": "2026-12-19T13:00:00-08:00"
+        "title": "That Day, on the Beach",
+        "startTime": "2027-01-01T15:00:00-08:00"
       },
       {
-        "title": "Fatherland",
-        "startTime": "2026-12-19T15:40:00-08:00"
-      },
-      {
-        "title": "Minotaur",
-        "startTime": "2026-12-19T17:35:00-08:00"
-      },
-      {
-        "title": "All of a Sudden",
-        "startTime": "2026-12-30T18:00:00-08:00"
+        "title": "2026 Sundance Film Festival Short Film Tour",
+        "startTime": "2027-01-01T18:20:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
