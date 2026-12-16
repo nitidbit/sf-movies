@@ -1,10 +1,10 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2026-12-14T13:33:53.196Z",
+  "generatedAt": "2026-12-16T13:28:47.564Z",
   "status": "discrepancies",
   "report": {
-    "matched": 39,
+    "matched": 35,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -73,13 +73,125 @@
         "startTime": "2027-01-07T19:30:00-08:00"
       },
       {
+        "title": "Onwards and Sideways",
+        "startTime": "2027-02-18T19:30:00-08:00"
+      },
+      {
+        "title": "Birds of War",
+        "startTime": "2027-02-19T15:00:00-08:00"
+      },
+      {
+        "title": "Glenrothan",
+        "startTime": "2027-02-19T17:15:00-08:00"
+      },
+      {
+        "title": "Out There",
+        "startTime": "2027-02-19T19:30:00-08:00"
+      },
+      {
+        "title": "Pike River",
+        "startTime": "2027-02-20T11:00:00-08:00"
+      },
+      {
+        "title": "Nika & Madison",
+        "startTime": "2027-02-20T13:30:00-08:00"
+      },
+      {
+        "title": "Rose of Nevada",
+        "startTime": "2027-02-20T15:30:00-08:00"
+      },
+      {
+        "title": "California Schemin'",
+        "startTime": "2027-02-20T18:15:00-08:00"
+      },
+      {
+        "title": "Hallow Road",
+        "startTime": "2027-02-20T20:45:00-08:00"
+      },
+      {
+        "title": "Homebound",
+        "startTime": "2027-02-21T11:00:00-08:00"
+      },
+      {
+        "title": "The Heart Is a Muscle",
+        "startTime": "2027-02-21T13:30:00-08:00"
+      },
+      {
+        "title": "Winter of the Crow",
+        "startTime": "2027-02-21T15:30:00-08:00"
+      },
+      {
+        "title": "Learning to Breathe Under Water",
+        "startTime": "2027-02-21T18:00:00-08:00"
+      },
+      {
+        "title": "Chasing Millions",
+        "startTime": "2027-02-21T20:00:00-08:00"
+      },
+      {
+        "title": "The Piano Tuner",
+        "startTime": "2027-02-22T15:00:00-08:00"
+      },
+      {
+        "title": "Ish",
+        "startTime": "2027-02-22T17:00:00-08:00"
+      },
+      {
+        "title": "The Education of Jane Cumming",
+        "startTime": "2027-02-22T19:00:00-08:00"
+      },
+      {
+        "title": "Peter Asher: Everywhere Man",
+        "startTime": "2027-02-23T14:30:00-08:00"
+      },
+      {
+        "title": "Virginia Woolf's Night & Day",
+        "startTime": "2027-02-23T17:00:00-08:00"
+      },
+      {
+        "title": "Extra Geography",
+        "startTime": "2027-02-23T19:15:00-08:00"
+      },
+      {
+        "title": "Broken",
+        "startTime": "2027-02-24T14:30:00-08:00"
+      },
+      {
+        "title": "Think of England",
+        "startTime": "2027-02-24T16:45:00-08:00"
+      },
+      {
+        "title": "I See Buildings Fall Like Lightning",
+        "startTime": "2027-02-24T19:15:00-08:00"
+      },
+      {
+        "title": "Everybody to Kenmure Street",
+        "startTime": "2027-02-25T13:30:00-08:00"
+      },
+      {
+        "title": "The Incomer",
+        "startTime": "2027-02-25T16:00:00-08:00"
+      },
+      {
+        "title": "Effi o Blaenau",
+        "startTime": "2027-02-25T18:30:00-08:00"
+      },
+      {
         "title": "Mostly British Pass",
         "startTime": "2027-02-25T23:00:00-08:00"
+      },
+      {
+        "title": "Strongroom",
+        "startTime": "2027-02-27T14:00:00-08:00"
+      },
+      {
+        "title": "The Long Memory",
+        "startTime": "2027-02-27T16:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 1,
     "excluded": {
-      "ours": 4,
+      "ours": 3,
       "scenef": 0
     }
   }
