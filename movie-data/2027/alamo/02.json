@@ -1,6 +1,14 @@
 [
   {
     "theater": "Alamo",
+    "title": "Chicago",
+    "startTime": "2027-02-01T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3cbc94e3b490",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago."
+  },
+  {
+    "theater": "Alamo",
     "title": "Bones",
     "startTime": "2027-02-02T21:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/5d58419efe05",
@@ -14,5 +22,13 @@
     "sourceUrl": "https://scenef.com/go/d5d9f810d182",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A hard-nosed cop reluctantly teams up with a wise-cracking criminal temporarily paroled to him, in order to track down a killer."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Eve's Bayou",
+    "startTime": "2027-02-21T18:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/8b5bf2a09338",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Summer heats up in rural Louisiana beside Eve’s Bayou, 1962, as the Batiste family tries to survive the secrets they’ve kept and the betrayals they’ve endured."
   }
 ]
