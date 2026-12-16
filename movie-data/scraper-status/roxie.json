@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-15T13:51:28.819Z",
+  "generatedAt": "2026-12-16T13:51:19.412Z",
   "status": "discrepancies",
   "report": {
-    "matched": 68,
+    "matched": 65,
     "timeMismatches": [],
     "titleMismatches": [],
     "oursOnly": [
@@ -53,10 +53,6 @@
       {
         "title": "That Day, on the Beach",
         "startTime": "2027-01-01T15:00:00-08:00"
-      },
-      {
-        "title": "2026 Sundance Film Festival Short Film Tour",
-        "startTime": "2027-01-01T18:20:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
