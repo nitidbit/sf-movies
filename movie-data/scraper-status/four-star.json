@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-15T13:43:27.439Z",
+  "generatedAt": "2026-12-16T13:40:20.067Z",
   "status": "discrepancies",
   "report": {
-    "matched": 34,
+    "matched": 32,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -29,10 +29,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "LIVE MUSIC: Robber Robber, Bloodsports (Presented by THROWIN' BO'S)",
-        "startTime": "2026-12-16T20:00:00-08:00"
-      },
       {
         "title": "Winter Wonderland Cartoons",
         "startTime": "2026-12-19T10:00:00-08:00"
@@ -90,7 +86,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 5,
+      "ours": 9,
       "scenef": 0
     }
   }
