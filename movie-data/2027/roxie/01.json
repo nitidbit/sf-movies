@@ -29,6 +29,27 @@
   },
   {
     "theater": "Roxie",
+    "title": "Coward – Oscar® Shortlisted!",
+    "startTime": "2027-01-08T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270108-1800",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Belgium Set at the height of World War I in the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Artificial",
+    "startTime": "2027-01-08T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2045",
+    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Rewind Presents: Twilight (2008)",
+    "startTime": "2027-01-19T21:15:00-08:00",
+    "sourceUrl": "https://roxie.com/film/twilight-2008/#showtimes-20270119-2115",
+    "synopsis": "Rewind Presents: Twilight (2008) w/ Live Drag! Rewind Returns for another round of Twilight + Drag at the Roxie!  Directed by Catherine Hardwicke WHEN YOU […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "The Incredibly True Adventure of Two Girls in Love",
     "startTime": "2027-01-20T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-incredibly-true-adventure-of-two-girls-in-love/#showtimes-20270120-1800",
@@ -40,5 +61,12 @@
     "startTime": "2027-01-25T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/loving-vincent/#showtimes-20270125-1800",
     "synopsis": "As the world’s first fully painted feature film, the Oscar-nominated Loving Vincent (2017) tells the story of Vincent van Gogh’s final days and tragic death […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Rose – Oscar® Shortlisted!",
+    "startTime": "2027-01-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/rose-oscar-shortlisted/#showtimes-20270129-1800",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Austria We only imagine and invent ourselves. Oscar nominee Sandra Hüller […]"
   }
 ]

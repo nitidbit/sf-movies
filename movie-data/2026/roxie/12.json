@@ -697,7 +697,7 @@
     "title": "New People: Merry Christmas, Mr. Lawrence",
     "startTime": "2026-12-17T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/#showtimes-20261217-1800",
-    "synopsis": "In this captivating, skewed World War II drama from Nagisa Oshima, David Bowie regally embodies Celliers, a British officer interned by the Japanese as […]"
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. In this captivating, skewed World War II drama […]"
   },
   {
     "theater": "Roxie",
@@ -876,17 +876,17 @@
   },
   {
     "theater": "Roxie",
+    "title": "Straight Circle",
+    "startTime": "2026-12-20T17:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
+    "synopsis": "Director Oscar Hudson in person for Q&A moderated by journalist Randy Myers! A pair of enemy soldiers stationed on a remote border in a […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Minotaur – Oscar® Shortlisted!",
     "startTime": "2026-12-20T17:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261220-1700",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "Straight Circle",
-    "startTime": "2026-12-20T17:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
-    "synopsis": "Director Oscar Hudson in person for Q&A moderated by Filmmaker Isaiah Saxon! A pair of enemy soldiers stationed on a remote border in a […]"
   },
   {
     "theater": "Roxie",
@@ -928,14 +928,7 @@
     "title": "Staff Pick: 8 Mile",
     "startTime": "2026-12-21T20:50:00-08:00",
     "sourceUrl": "https://roxie.com/film/staff-pick-8-mile/#showtimes-20261221-2050",
-    "synopsis": "Mabie’s Staff Pick! The people of Detroit know 8 Mile as the city limit, a border, a boundary. It is also a psychological dividing […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "Nuisance Bear",
-    "startTime": "2026-12-22T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
-    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+    "synopsis": "Mabie’s Staff Pick! Come in your best Eminem/Slim Shady/Marshall Mathers costume and win a special prize! Load up on errthang Eminem and flex your […]"
   },
   {
     "theater": "Roxie",
@@ -943,6 +936,13 @@
     "startTime": "2026-12-22T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-muppet-christmas-carol/#showtimes-20261222-1800",
     "synopsis": "Part of Roxie Kids! Tis the season for love, laughter and one of the most cherished stories of all time. Join Kermit the Frog, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-22T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
   },
   {
     "theater": "Roxie",
@@ -1009,17 +1009,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "All of a Sudden – Oscar® Shortlisted!",
-    "startTime": "2026-12-26T15:30:00-08:00",
-    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261226-1530",
-    "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Bitter Christmas",
     "startTime": "2026-12-26T15:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261226-1530",
     "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "All of a Sudden – Oscar® Shortlisted!",
+    "startTime": "2026-12-26T15:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261226-1530",
+    "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
   },
   {
     "theater": "Roxie",
