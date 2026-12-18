@@ -1,17 +1,12 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-17T13:40:35.430Z",
+  "generatedAt": "2026-12-18T13:40:33.527Z",
   "status": "discrepancies",
   "report": {
     "matched": 32,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-17T20:00:00-08:00",
-        "ourTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Solo), R.E. Seraphin",
-        "scenefTitle": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Duo)"
-      },
       {
         "startTime": "2026-12-18T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: Country Risquè, Samantha Henson, Sam Hirst",
@@ -51,6 +46,10 @@
       },
       {
         "title": "Closed for a Private Event",
+        "startTime": "2027-01-02T12:30:00-08:00"
+      },
+      {
+        "title": "Closed for a Private Event",
         "startTime": "2027-01-09T18:00:00-08:00"
       },
       {
@@ -86,7 +85,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 9,
+      "ours": 8,
       "scenef": 0
     }
   }
