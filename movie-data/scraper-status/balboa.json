@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-17T13:24:14.046Z",
+  "generatedAt": "2026-12-18T13:21:31.823Z",
   "status": "discrepancies",
   "report": {
-    "matched": 85,
+    "matched": 107,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -16,6 +16,11 @@
         "startTime": "2026-12-20T19:00:00-08:00",
         "ourTitle": "McCabe and Mrs. Miller",
         "scenefTitle": "McCabe & Mrs. Miller"
+      },
+      {
+        "startTime": "2027-01-18T19:00:00-08:00",
+        "ourTitle": "Look Back",
+        "scenefTitle": "Artificial"
       }
     ],
     "oursOnly": [],
@@ -131,11 +136,55 @@
       {
         "title": "Werwulf",
         "startTime": "2027-01-07T19:30:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-15T19:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-16T13:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-16T16:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-16T19:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-17T13:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-17T16:00:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-17T19:00:00-08:00"
+      },
+      {
+        "title": "Look Back (Live Action)",
+        "startTime": "2027-01-18T19:30:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-19T19:30:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-20T19:30:00-08:00"
+      },
+      {
+        "title": "Artificial",
+        "startTime": "2027-01-21T19:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 4,
+      "ours": 0,
       "scenef": 0
     }
   }
