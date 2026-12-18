@@ -876,17 +876,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Straight Circle",
-    "startTime": "2026-12-20T17:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
-    "synopsis": "Director Oscar Hudson in person for Q&A moderated by journalist Randy Myers! A pair of enemy soldiers stationed on a remote border in a […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur – Oscar® Shortlisted!",
     "startTime": "2026-12-20T17:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261220-1700",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Straight Circle",
+    "startTime": "2026-12-20T17:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/straight-circle/#showtimes-20261220-1700",
+    "synopsis": "Director Oscar Hudson in person for Q&A moderated by journalist Randy Myers! A pair of enemy soldiers stationed on a remote border in a […]"
   },
   {
     "theater": "Roxie",
@@ -904,17 +904,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Carol",
-    "startTime": "2026-12-21T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/carol/#showtimes-20261221-1800",
-    "synopsis": "Presented by OUTlook and Frameline Before the film, Frameline will host a Cate Blanchett-themed costume contest, so whether you’re sporting Galadriel garb, a Crystal […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "The Friend’s House Is Here",
     "startTime": "2026-12-21T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261221-1800",
     "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Carol",
+    "startTime": "2026-12-21T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/carol/#showtimes-20261221-1800",
+    "synopsis": "Presented by OUTlook and Frameline Before the film, Frameline will host a Cate Blanchett-themed costume contest, so whether you’re sporting Galadriel garb, a Crystal […]"
   },
   {
     "theater": "Roxie",
@@ -932,17 +932,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "The Muppet Christmas Carol",
-    "startTime": "2026-12-22T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/the-muppet-christmas-carol/#showtimes-20261222-1800",
-    "synopsis": "Part of Roxie Kids! Tis the season for love, laughter and one of the most cherished stories of all time. Join Kermit the Frog, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Nuisance Bear",
     "startTime": "2026-12-22T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
     "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The Muppet Christmas Carol",
+    "startTime": "2026-12-22T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-muppet-christmas-carol/#showtimes-20261222-1800",
+    "synopsis": "Part of Roxie Kids! Tis the season for love, laughter and one of the most cherished stories of all time. Join Kermit the Frog, […]"
   },
   {
     "theater": "Roxie",
@@ -981,6 +981,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Theater Closed: Dec. 24, 2026",
+    "startTime": "2026-12-24T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/theater-closed-dec-24-2025/#showtimes-20261224-2000",
+    "synopsis": "You’d best be advised not trying to buy tix for this show – it will harsh your holiday mellow when you find your cinematic […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "La Gradiva",
     "startTime": "2026-12-25T15:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261225-1510",
@@ -1009,17 +1016,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Bitter Christmas",
-    "startTime": "2026-12-26T15:30:00-08:00",
-    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261226-1530",
-    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "All of a Sudden – Oscar® Shortlisted!",
     "startTime": "2026-12-26T15:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261226-1530",
     "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2026-12-26T15:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20261226-1530",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
   },
   {
     "theater": "Roxie",
@@ -1100,17 +1107,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Orlando (35mm)",
-    "startTime": "2026-12-29T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20261229-1800",
-    "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Hen",
     "startTime": "2026-12-29T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
     "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Orlando (35mm)",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20261229-1800",
+    "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
   },
   {
     "theater": "Roxie",
@@ -1125,5 +1132,12 @@
     "startTime": "2026-12-30T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261230-1815",
     "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Theater Closed: Dec. 31, 2026",
+    "startTime": "2026-12-31T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/theater-closed-dec-31-2025/#showtimes-20261231-1800",
+    "synopsis": "So, please. Please… please…please…. DON’T BUY A TICKET! We’ll be back next year, January 1st, 2027 Happy New Year!"
   }
 ]

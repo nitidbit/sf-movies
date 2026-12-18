@@ -1,21 +1,13 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-17T13:51:24.494Z",
+  "generatedAt": "2026-12-18T13:51:07.698Z",
   "status": "discrepancies",
   "report": {
-    "matched": 65,
+    "matched": 62,
     "timeMismatches": [],
     "titleMismatches": [],
     "oursOnly": [
-      {
-        "title": "New People: Merry Christmas, Mr. Lawrence",
-        "startTime": "2026-12-17T18:00:00-08:00"
-      },
-      {
-        "title": "New People: In the Mood for Love",
-        "startTime": "2026-12-17T20:35:00-08:00"
-      },
       {
         "title": "New People: Tokyo Godfathers",
         "startTime": "2026-12-18T18:20:00-08:00"
@@ -47,6 +39,14 @@
       {
         "title": "New People: Tokyo Godfathers",
         "startTime": "2026-12-20T16:00:00-08:00"
+      },
+      {
+        "title": "Theater Closed: Dec. 24, 2026",
+        "startTime": "2026-12-24T20:00:00-08:00"
+      },
+      {
+        "title": "Theater Closed: Dec. 31, 2026",
+        "startTime": "2026-12-31T18:00:00-08:00"
       }
     ],
     "scenefOnly": [
