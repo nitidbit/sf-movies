@@ -1,0 +1,26 @@
+[
+  {
+    "theater": "Alamo",
+    "title": "Gattaca",
+    "startTime": "2027-03-17T19:00:00-07:00",
+    "sourceUrl": "https://scenef.com/go/85e8ce43e2ac",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Vincent is an all-too-human man who dares to defy a system obsessed with genetic perfection. He is an \"In-Valid\" who assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The End of Evangelion",
+    "startTime": "2027-03-19T21:30:00-07:00",
+    "sourceUrl": "https://scenef.com/go/62a39757938b",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The fate of destruction is also the joy of rebirth"
+  },
+  {
+    "theater": "Alamo",
+    "title": "Boogie Nights",
+    "startTime": "2027-03-29T19:00:00-07:00",
+    "sourceUrl": "https://scenef.com/go/825617323cfc",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality."
+  }
+]
