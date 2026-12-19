@@ -904,17 +904,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "The Friend’s House Is Here",
-    "startTime": "2026-12-21T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261221-1800",
-    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Carol",
     "startTime": "2026-12-21T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/carol/#showtimes-20261221-1800",
     "synopsis": "Presented by OUTlook and Frameline Before the film, Frameline will host a Cate Blanchett-themed costume contest, so whether you’re sporting Galadriel garb, a Crystal […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The Friend’s House Is Here",
+    "startTime": "2026-12-21T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20261221-1800",
+    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
   },
   {
     "theater": "Roxie",
@@ -932,17 +932,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Nuisance Bear",
-    "startTime": "2026-12-22T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
-    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "The Muppet Christmas Carol",
     "startTime": "2026-12-22T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/the-muppet-christmas-carol/#showtimes-20261222-1800",
     "synopsis": "Part of Roxie Kids! Tis the season for love, laughter and one of the most cherished stories of all time. Join Kermit the Frog, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-22T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261222-1800",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
   },
   {
     "theater": "Roxie",
@@ -1044,6 +1044,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2026-12-26T20:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261226-2005",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Almost Midnights: The Great Silence",
     "startTime": "2026-12-26T22:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/almost-midnights-the-great-silence/#showtimes-20261226-2230",
@@ -1100,17 +1107,17 @@
   },
   {
     "theater": "Roxie",
+    "title": "La Bola Negra – Oscar® Shortlisted!",
+    "startTime": "2026-12-28T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20261228-2010",
+    "synopsis": "Special 35mm Screening – Sunday, January 3 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, join us on […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Ken Russell’s The Devils (4K Restoration)",
     "startTime": "2026-12-28T21:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/#showtimes-20261228-2100",
     "synopsis": "In 17th-century France, Father Urbain Grandier’s protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun’s […]"
-  },
-  {
-    "theater": "Roxie",
-    "title": "Hen",
-    "startTime": "2026-12-29T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
-    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
   },
   {
     "theater": "Roxie",
@@ -1121,6 +1128,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "La Gradiva",
     "startTime": "2026-12-29T20:05:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261229-2005",
@@ -1128,10 +1142,31 @@
   },
   {
     "theater": "Roxie",
+    "title": "Fatherland – Oscar® Shortlisted!",
+    "startTime": "2026-12-29T20:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261229-2005",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Poland FATHERLAND centres on the relationship between the Nobel Prize-winning writer […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2026-12-30T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20261230-1800",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "All of a Sudden – Oscar® Shortlisted!",
     "startTime": "2026-12-30T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20261230-1815",
     "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-30T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261230-2000",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
     "theater": "Roxie",
