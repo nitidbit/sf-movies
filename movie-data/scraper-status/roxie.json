@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-20T13:51:25.774Z",
+  "generatedAt": "2026-12-21T13:51:26.955Z",
   "status": "discrepancies",
   "report": {
-    "matched": 64,
+    "matched": 57,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -14,14 +14,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "New People: Tokyo Godfathers",
-        "startTime": "2026-12-20T13:45:00-08:00"
-      },
-      {
-        "title": "New People: Tokyo Godfathers",
-        "startTime": "2026-12-20T16:00:00-08:00"
-      },
       {
         "title": "Theater Closed: Dec. 24, 2026",
         "startTime": "2026-12-24T20:00:00-08:00"
