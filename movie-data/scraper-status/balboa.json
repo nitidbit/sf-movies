@@ -1,22 +1,12 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-20T13:24:50.215Z",
+  "generatedAt": "2026-12-21T13:21:05.808Z",
   "status": "discrepancies",
   "report": {
-    "matched": 96,
+    "matched": 95,
     "timeMismatches": [],
     "titleMismatches": [
-      {
-        "startTime": "2026-12-20T16:00:00-08:00",
-        "ourTitle": "McCabe and Mrs. Miller",
-        "scenefTitle": "McCabe & Mrs. Miller"
-      },
-      {
-        "startTime": "2026-12-20T19:00:00-08:00",
-        "ourTitle": "McCabe and Mrs. Miller",
-        "scenefTitle": "McCabe & Mrs. Miller"
-      },
       {
         "startTime": "2027-01-18T19:00:00-08:00",
         "ourTitle": "Look Back",
@@ -184,7 +174,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
+      "ours": 0,
       "scenef": 0
     }
   }
