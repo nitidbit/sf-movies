@@ -4121,6 +4121,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Apartment",
+    "startTime": "2026-12-28T12:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b2c40e4b33f2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
+  },
+  {
+    "theater": "Alamo",
     "title": "Dune: Part Three",
     "startTime": "2026-12-28T14:10:00-08:00",
     "sourceUrl": "https://scenef.com/go/2738f38e257b",
@@ -4385,6 +4393,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Shining",
+    "startTime": "2026-12-29T22:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1706279c4bfe",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Debut",
     "startTime": "2026-12-29T22:40:00-08:00",
     "sourceUrl": "https://scenef.com/go/20588eca5e36",
@@ -4398,6 +4414,22 @@
     "sourceUrl": "https://scenef.com/go/dd34270b5d16",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "When Harry Met Sally...",
+    "startTime": "2026-12-30T11:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9f8e2bfdfd63",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-30T11:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f7628f57ac46",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -4521,9 +4553,89 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Shining",
+    "startTime": "2026-12-30T21:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/cedcec6956dd",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Debut",
     "startTime": "2026-12-30T22:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/a94a28a694fa",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-31T11:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/a5c90600b780",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-31T11:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/84e1b788762e",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Debut",
+    "startTime": "2026-12-31T12:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/0e33be707f53",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-31T12:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/34a9687838e2",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Mars Attacks!",
+    "startTime": "2026-12-31T12:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4a8b56ac899a",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-31T14:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/084a331ff07f",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-31T15:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/f6ebbca97fee",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-31T15:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/4468eb9592b4",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Debut",
+    "startTime": "2026-12-31T15:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7497d9191224",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
   },
@@ -4534,5 +4646,45 @@
     "sourceUrl": "https://scenef.com/go/cc3f8555378c",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Frankenstein",
+    "startTime": "2026-12-31T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7e46da73aad9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2026-12-31T18:10:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2315f67ab3aa",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2026-12-31T18:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/256397967be3",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Werwulf",
+    "startTime": "2026-12-31T18:45:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d2ccc0ca3099",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "The Debut",
+    "startTime": "2026-12-31T19:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/74a2f8a0a3a7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
   }
 ]
