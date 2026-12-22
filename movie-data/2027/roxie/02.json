@@ -1,6 +1,13 @@
 [
   {
     "theater": "Roxie",
+    "title": "New People: Millennium Mambo",
+    "startTime": "2027-02-12T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-millennium-mambo/#showtimes-20270212-2045",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. A stylish and seductive immersion in the neon-lit, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Cinema Masala: Hum Aapke Hain Koun..!",
     "startTime": "2027-02-14T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/cinema-masala-hum-aapke-hain-koun/#showtimes-20270214-1300",

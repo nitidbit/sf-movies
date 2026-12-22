@@ -1086,17 +1086,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur – Oscar® Shortlisted!",
-    "startTime": "2026-12-27T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261227-2000",
-    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "NAZA – Oscar® Shortlisted!",
     "startTime": "2026-12-27T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/naza/#showtimes-20261227-2000",
     "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) In secret conversations on the rooftops of Tel Aviv at night, the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2026-12-27T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20261227-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
   },
   {
     "theater": "Roxie",
@@ -1128,17 +1128,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Hen",
-    "startTime": "2026-12-29T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
-    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Orlando (35mm)",
     "startTime": "2026-12-29T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20261229-1800",
     "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2026-12-29T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20261229-1800",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
   },
   {
     "theater": "Roxie",

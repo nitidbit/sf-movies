@@ -8,16 +8,58 @@
   },
   {
     "theater": "Roxie",
-    "title": "That Day, On the Beach",
+    "title": "Artificial",
+    "startTime": "2027-01-08T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2045",
+    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "That Day, On the Beach (New Restoration)",
     "startTime": "2027-01-01T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/that-day-on-the-beach/#showtimes-20270101-1500",
-    "synopsis": "The debut slow-cinema jam by Taiwanese legend Edward Yang (YI YI, MAHJONG, TAIPEI STORY). Often cited as the opening shot of the Taiwanese New […]"
+    "synopsis": "NEW 2K RESTORATION The debut slow-cinema jam by Taiwanese legend Edward Yang (YI YI, MAHJONG, TAIPEI STORY). Often cited as the opening shot of […]"
   },
   {
     "theater": "Roxie",
     "title": "2026 Sundance Film Festival Short Film Tour",
     "startTime": "2027-01-01T18:25:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270101-1825",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Bitter Christmas",
+    "startTime": "2027-01-02T13:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/bitter-christmas/#showtimes-20270102-1300",
+    "synopsis": "Check out IN THE MOOD FOR ALMODÓVAR, our limited series celebrating three earlier works by Pedro Almodóvar. The incomparable Almodóvar has been rendering the life of the creative […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "All of a Sudden – Oscar® Shortlisted!",
+    "startTime": "2027-01-02T13:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20270102-1305",
+    "synopsis": "Co-presented by the Japan Society of Northern California Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Japan WINNER, BEST […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2027-01-02T15:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20270102-1525",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-02T17:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270102-1700",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
     "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
   },
   {
@@ -36,6 +78,34 @@
   },
   {
     "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-04T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270104-1800",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2027-01-04T18:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20270104-1820",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-04T20:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270104-2010",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Steal This Story, Please!",
+    "startTime": "2027-01-05T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/steal-this-story-please-2/#showtimes-20270105-1800",
+    "synopsis": "Amy Goodman and director Tia Lessin will join us in person for a Q&A on Tuesday, January 5! Amy Goodman takes on soldiers, politicians, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Man’s Castle (1933)",
     "startTime": "2027-01-05T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/mans-castle-1933/#showtimes-20270105-1800",
@@ -43,10 +113,45 @@
   },
   {
     "theater": "Roxie",
-    "title": "That Day, On the Beach",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-05T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270105-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-05T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270105-2045",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-06T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270106-2030",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "That Day, On the Beach (New Restoration)",
     "startTime": "2027-01-07T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/that-day-on-the-beach/#showtimes-20270107-1800",
-    "synopsis": "The debut slow-cinema jam by Taiwanese legend Edward Yang (YI YI, MAHJONG, TAIPEI STORY). Often cited as the opening shot of the Taiwanese New […]"
+    "synopsis": "NEW 2K RESTORATION The debut slow-cinema jam by Taiwanese legend Edward Yang (YI YI, MAHJONG, TAIPEI STORY). Often cited as the opening shot of […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "The Friend’s House Is Here",
+    "startTime": "2027-01-07T18:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/the-friends-house-is-here/#showtimes-20270107-1820",
+    "synopsis": "Co-director Hossein Keshavarz in person for Q&A on Saturday, December 12  In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Ken Russell’s The Devils (4K Restoration)",
+    "startTime": "2027-01-07T21:15:00-08:00",
+    "sourceUrl": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/#showtimes-20270107-2115",
+    "synopsis": "In 17th-century France, Father Urbain Grandier’s protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun’s […]"
   },
   {
     "theater": "Roxie",
@@ -58,8 +163,8 @@
   {
     "theater": "Roxie",
     "title": "Artificial",
-    "startTime": "2027-01-08T20:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2045",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2040",
     "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
   },
   {
@@ -78,10 +183,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Goodbye South, Goodbye",
+    "title": "Goodbye South, Goodbye (4K Restoration)",
     "startTime": "2027-01-15T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/goodbye-south-goodbye/#showtimes-20270115-1800",
-    "synopsis": "A pioneering figure of the Taiwanese New Wave, Hou Hsiao-hsien cemented his status as one of cinema’s inimitable visionaries with 1996’s GOODBYE SOUTH, GOODBYE, […]"
+    "synopsis": "NEW 4K RESTORATION Riding the momentum from a trio of internationally acclaimed gems (A City of SadnessThe Puppetmaster, and Good Men, Good Women), Hou Hsiao-hsien […]"
   },
   {
     "theater": "Roxie",
@@ -92,10 +197,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Goodbye South, Goodbye",
+    "title": "Goodbye South, Goodbye (4K Restoration)",
     "startTime": "2027-01-16T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/goodbye-south-goodbye/#showtimes-20270116-1815",
-    "synopsis": "A pioneering figure of the Taiwanese New Wave, Hou Hsiao-hsien cemented his status as one of cinema’s inimitable visionaries with 1996’s GOODBYE SOUTH, GOODBYE, […]"
+    "synopsis": "NEW 4K RESTORATION Riding the momentum from a trio of internationally acclaimed gems (A City of SadnessThe Puppetmaster, and Good Men, Good Women), Hou Hsiao-hsien […]"
   },
   {
     "theater": "Roxie",
@@ -131,5 +236,19 @@
     "startTime": "2027-01-29T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/rose-oscar-shortlisted/#showtimes-20270129-1800",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Austria We only imagine and invent ourselves. Oscar nominee Sandra Hüller […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Yi Yi",
+    "startTime": "2027-01-29T18:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-yi-yi/#showtimes-20270129-1830",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. The extraordinary final film by Edward Yang, a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Yi Yi",
+    "startTime": "2027-01-30T16:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-yi-yi/#showtimes-20270130-1600",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. The extraordinary final film by Edward Yang, a […]"
   }
 ]
