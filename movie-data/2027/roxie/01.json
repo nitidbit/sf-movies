@@ -15,6 +15,20 @@
   },
   {
     "theater": "Roxie",
+    "title": "Artificial",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2040",
+    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Coward – Oscar® Shortlisted!",
+    "startTime": "2027-01-09T17:50:00-08:00",
+    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270109-1750",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Belgium Set at the height of World War I in the […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "That Day, On the Beach (New Restoration)",
     "startTime": "2027-01-01T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/that-day-on-the-beach/#showtimes-20270101-1500",
@@ -162,24 +176,38 @@
   },
   {
     "theater": "Roxie",
-    "title": "Artificial",
-    "startTime": "2027-01-08T20:40:00-08:00",
-    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270108-2040",
-    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+    "title": "Light Pillar",
+    "startTime": "2027-01-08T18:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/light-pillar/#showtimes-20270108-1840",
+    "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to […]"
   },
   {
     "theater": "Roxie",
     "title": "Coward – Oscar® Shortlisted!",
-    "startTime": "2027-01-09T17:50:00-08:00",
-    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270109-1750",
+    "startTime": "2027-01-09T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270109-1800",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Belgium Set at the height of World War I in the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Light Pillar",
+    "startTime": "2027-01-09T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/light-pillar/#showtimes-20270109-1800",
+    "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Light Pillar",
+    "startTime": "2027-01-10T15:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/light-pillar/#showtimes-20270110-1500",
+    "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to […]"
   },
   {
     "theater": "Roxie",
     "title": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
     "startTime": "2027-01-10T15:50:00-08:00",
     "sourceUrl": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/#showtimes-20270110-1550",
-    "synopsis": "New technology, old behavior. Playing in 35mm on January 10 alongside our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes aim at […]"
+    "synopsis": "New technology, old behavior. Playing in 35mm on January 10 before our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes aim at […]"
   },
   {
     "theater": "Roxie",
@@ -190,6 +218,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: All of a Sudden – Oscar® Shortlisted!",
+    "startTime": "2027-01-15T18:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-all-of-a-sudden/#showtimes-20270115-1830",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. SNEAK PREVIEWCo-presented by the Japan Society of Northern […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Arthouse 50: Perfumed Nightmare",
     "startTime": "2027-01-16T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/arthouse-50-perfumed-nightmare/#showtimes-20270116-1300",
@@ -197,10 +232,31 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: Whisper of the Heart",
+    "startTime": "2027-01-16T16:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-whisper-of-the-heart/#showtimes-20270116-1600",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. The first and only feature directed by veteran […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Goodbye South, Goodbye (4K Restoration)",
     "startTime": "2027-01-16T18:15:00-08:00",
     "sourceUrl": "https://roxie.com/film/goodbye-south-goodbye/#showtimes-20270116-1815",
     "synopsis": "NEW 4K RESTORATION Riding the momentum from a trio of internationally acclaimed gems (A City of SadnessThe Puppetmaster, and Good Men, Good Women), Hou Hsiao-hsien […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: All About Lily Chou-Chou",
+    "startTime": "2027-01-16T18:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-all-about-lily-chou-chou/#showtimes-20270116-1830",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. For kids around the world, music is often […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Whisper of the Heart",
+    "startTime": "2027-01-17T13:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-whisper-of-the-heart/#showtimes-20270117-1300",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. The first and only feature directed by veteran […]"
   },
   {
     "theater": "Roxie",
@@ -218,10 +274,31 @@
   },
   {
     "theater": "Roxie",
+    "title": "New People: All of a Sudden – Oscar® Shortlisted!",
+    "startTime": "2027-01-22T18:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-all-of-a-sudden/#showtimes-20270122-1830",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. SNEAK PREVIEWCo-presented by the Japan Society of Northern […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Staff Pick: Now, Voyager (35mm)",
     "startTime": "2027-01-23T12:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/staff-pick-now-voyager-35mm/#showtimes-20270123-1230",
-    "synopsis": "Zora’s Staff Pick! “Don’t let’s ask for the moon. We have the stars…” In one of her definitive roles, Bette Davis plays the dowdy […]"
+    "synopsis": "Zora’s Staff Pick! In one of her definitive roles, Bette Davis plays the dowdy spinster aunt of a moneyed Boston family who has withered […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: The Taste of Tea",
+    "startTime": "2027-01-23T16:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-the-taste-of-tea/#showtimes-20270123-1600",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Playing in a sterling new transfer, Ishii’s third […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: Ocean Waves",
+    "startTime": "2027-01-23T19:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-ocean-waves/#showtimes-20270123-1900",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. Rarely seen outside of Japan, Ocean Waves is […]"
   },
   {
     "theater": "Roxie",
