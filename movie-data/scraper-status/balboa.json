@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-22T13:21:43.738Z",
+  "generatedAt": "2026-12-23T13:21:40.122Z",
   "status": "discrepancies",
   "report": {
-    "matched": 93,
+    "matched": 100,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -13,7 +13,16 @@
         "scenefTitle": "Artificial"
       }
     ],
-    "oursOnly": [],
+    "oursOnly": [
+      {
+        "title": "I Don't Want to Be a Magical Girl",
+        "startTime": "2027-01-30T13:00:00-08:00"
+      },
+      {
+        "title": "Cameron Winter at Carnegie Hall",
+        "startTime": "2027-01-31T15:30:00-08:00"
+      }
+    ],
     "scenefOnly": [
       {
         "title": "Werwulf",
@@ -128,6 +137,10 @@
         "startTime": "2027-01-07T19:30:00-08:00"
       },
       {
+        "title": "The Beautiful Troublemaker",
+        "startTime": "2027-01-12T18:00:00-08:00"
+      },
+      {
         "title": "Artificial",
         "startTime": "2027-01-15T19:00:00-08:00"
       },
@@ -170,11 +183,15 @@
       {
         "title": "Artificial",
         "startTime": "2027-01-21T19:00:00-08:00"
+      },
+      {
+        "title": "Cameron Winter at Carnegie Hall",
+        "startTime": "2027-01-30T21:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 0,
+      "ours": 2,
       "scenef": 0
     }
   }
