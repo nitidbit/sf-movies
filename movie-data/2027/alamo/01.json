@@ -17,6 +17,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Ong-Bak: The Thai Warrior",
+    "startTime": "2027-01-25T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/7c27fab3dab7",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A new breed of martial arts hero is born"
+  },
+  {
+    "theater": "Alamo",
     "title": "Megalopolis",
     "startTime": "2027-01-01T16:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/64d15d2d55b6",
@@ -401,6 +409,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Tangles",
+    "startTime": "2027-01-21T18:00:00-08:00",
+    "sourceUrl": "https://scenef.com/go/9daf99385349",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need."
+  },
+  {
+    "theater": "Alamo",
     "title": "35mm: THX 1138",
     "startTime": "2027-01-21T19:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/7e8edb69697e",
@@ -465,11 +481,11 @@
   },
   {
     "theater": "Alamo",
-    "title": "Ong-Bak: The Thai Warrior",
+    "title": "Mystery Voyage",
     "startTime": "2027-01-25T21:40:00-08:00",
-    "sourceUrl": "https://scenef.com/go/7c27fab3dab7",
+    "sourceUrl": "https://scenef.com/go/4147283190bd",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "A new breed of martial arts hero is born"
+    "synopsis": "A 1990s kung fu fantasia from Hong Kong"
   },
   {
     "theater": "Alamo",
