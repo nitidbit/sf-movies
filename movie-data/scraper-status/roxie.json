@@ -1,23 +1,24 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-23T13:51:12.506Z",
+  "generatedAt": "2026-12-24T13:51:20.703Z",
   "status": "discrepancies",
   "report": {
-    "matched": 65,
+    "matched": 75,
     "timeMismatches": [],
     "titleMismatches": [
       {
         "startTime": "2027-01-10T15:50:00-08:00",
         "ourTitle": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
         "scenefTitle": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
+      },
+      {
+        "startTime": "2027-01-13T18:00:00-08:00",
+        "ourTitle": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
+        "scenefTitle": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
       }
     ],
     "oursOnly": [
-      {
-        "title": "Theater Closed: Dec. 24, 2026",
-        "startTime": "2026-12-24T20:00:00-08:00"
-      },
       {
         "title": "Theater Closed: Dec. 31, 2026",
         "startTime": "2026-12-31T18:00:00-08:00"
@@ -65,13 +66,17 @@
     ],
     "scenefOnly": [
       {
+        "title": "La Gradiva",
+        "startTime": "2027-01-09T15:00:00-08:00"
+      },
+      {
         "title": "The Doctrine",
         "startTime": "2027-01-12T18:00:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 2,
+      "ours": 3,
       "scenef": 0
     }
   }

@@ -29,6 +29,34 @@
   },
   {
     "theater": "Roxie",
+    "title": "Hen",
+    "startTime": "2027-01-02T15:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20270102-1525",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-05T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270105-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-05T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270105-2045",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Light Pillar",
+    "startTime": "2027-01-09T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/light-pillar/#showtimes-20270109-1800",
+    "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "That Day, On the Beach (New Restoration)",
     "startTime": "2027-01-01T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/that-day-on-the-beach/#showtimes-20270101-1500",
@@ -57,10 +85,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Hen",
-    "startTime": "2027-01-02T15:25:00-08:00",
-    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20270102-1525",
-    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-02T15:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270102-1530",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
   },
   {
     "theater": "Roxie",
@@ -68,6 +96,20 @@
     "startTime": "2027-01-02T17:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270102-1700",
     "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
+    "startTime": "2027-01-02T17:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/raise-the-red-lantern/#showtimes-20270102-1720",
+    "synopsis": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books. Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father’s death, […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
   },
   {
     "theater": "Roxie",
@@ -85,10 +127,45 @@
   },
   {
     "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-03T15:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270103-1510",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-03T20:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270103-2020",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "La Bola Negra – Oscar® Shortlisted!",
     "startTime": "2027-01-03T15:20:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20270103-1520",
-    "synopsis": "Special 35mm Screening – Sunday, January 3 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, join us on […]"
+    "synopsis": "Special 35mm Screening – Sunday, January 3 & 9 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, join […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-03T18:10:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270103-1810",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Fatherland – Oscar® Shortlisted!",
+    "startTime": "2027-01-03T18:25:00-08:00",
+    "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20270103-1825",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Poland FATHERLAND centres on the relationship between the Nobel Prize-winning writer […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-03T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270103-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
   },
   {
     "theater": "Roxie",
@@ -127,17 +204,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur – Oscar® Shortlisted!",
-    "startTime": "2027-01-05T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270105-2000",
-    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+    "title": "Orlando (35mm)",
+    "startTime": "2027-01-05T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/orlando-35mm/#showtimes-20270105-2045",
+    "synopsis": "Sally Potter’s bold reimagining of Virginia Woolf’s classic novel endures as a remarkable love story, a witty journey through four centuries of English history, […]"
   },
   {
     "theater": "Roxie",
-    "title": "2026 Sundance Film Festival Short Film Tour",
-    "startTime": "2027-01-05T20:45:00-08:00",
-    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270105-2045",
-    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-06T18:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270106-1840",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
   },
   {
     "theater": "Roxie",
@@ -183,6 +260,20 @@
   },
   {
     "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270108-2040",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270108-2040",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Coward – Oscar® Shortlisted!",
     "startTime": "2027-01-09T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270109-1800",
@@ -190,10 +281,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Light Pillar",
-    "startTime": "2027-01-09T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/light-pillar/#showtimes-20270109-1800",
-    "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to […]"
+    "title": "La Bola Negra – Oscar® Shortlisted!",
+    "startTime": "2027-01-09T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20270109-2040",
+    "synopsis": "Special 35mm Screening – Sunday, January 3 & 9 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, join […]"
   },
   {
     "theater": "Roxie",
@@ -207,7 +298,35 @@
     "title": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
     "startTime": "2027-01-10T15:50:00-08:00",
     "sourceUrl": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/#showtimes-20270110-1550",
-    "synopsis": "New technology, old behavior. Playing in 35mm on January 10 before our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes aim at […]"
+    "synopsis": "New technology, old behavior. Playing in 35mm on January 10 & 13 before our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Coward – Oscar® Shortlisted!",
+    "startTime": "2027-01-10T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270110-1800",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Belgium Set at the height of World War I in the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Coward – Oscar® Shortlisted!",
+    "startTime": "2027-01-11T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/coward-oscar-shortlisted/#showtimes-20270111-1800",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Belgium Set at the height of World War I in the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
+    "startTime": "2027-01-13T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/#showtimes-20270113-1800",
+    "synopsis": "New technology, old behavior. Playing in 35mm on January 10 & 13 before our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-14T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270114-1800",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
     "theater": "Roxie",
@@ -225,10 +344,17 @@
   },
   {
     "theater": "Roxie",
+    "title": "Artificial",
+    "startTime": "2027-01-15T20:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270115-2030",
+    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Arthouse 50: Perfumed Nightmare",
     "startTime": "2027-01-16T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/arthouse-50-perfumed-nightmare/#showtimes-20270116-1300",
-    "synopsis": "Part of our Arthouse 50: Celebrating our 50th anniversary as an Arthouse. Presented by Filikula. Perfumed Nightmare (Mababangong Bangungot) focuses on the adventures of a […]"
+    "synopsis": "Part of our Arthouse 50: Celebrating our 50th anniversary as an Arthouse. Presented by Filikula. Co-presented by SOMA Pilipinas. Perfumed Nightmare (Mababangong Bangungot) focuses on […]"
   },
   {
     "theater": "Roxie",
