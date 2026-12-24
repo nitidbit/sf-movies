@@ -1,7 +1,7 @@
 {
   "slug": "ata",
   "theater": "ATA",
-  "generatedAt": "2026-12-23T14:14:16.724Z",
+  "generatedAt": "2026-12-24T14:13:46.071Z",
   "status": "ok",
   "report": {
     "matched": 0,
@@ -11,7 +11,7 @@
     "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 1,
+      "ours": 0,
       "scenef": 0
     }
   }
