@@ -1,12 +1,17 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2026-12-23T13:28:48.588Z",
+  "generatedAt": "2026-12-24T13:28:29.496Z",
   "status": "discrepancies",
   "report": {
-    "matched": 30,
+    "matched": 28,
     "timeMismatches": [],
     "titleMismatches": [
+      {
+        "startTime": "2027-02-17T19:00:00-08:00",
+        "ourTitle": "Thurston Moore and Mike Watt: An Evening of Spoken Word and Discussion",
+        "scenefTitle": "A Night with Thurston Moore and Mike Watt"
+      },
       {
         "startTime": "2027-04-05T19:00:00-07:00",
         "ourTitle": "National Theatre Live: Who’s Afraid of Virginia Woolf?",
@@ -199,7 +204,7 @@
     ],
     "collapsedDuplicates": 1,
     "excluded": {
-      "ours": 1,
+      "ours": 0,
       "scenef": 0
     }
   }
