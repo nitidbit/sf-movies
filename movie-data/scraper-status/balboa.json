@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2026-12-24T13:21:31.141Z",
+  "generatedAt": "2026-12-25T13:21:41.164Z",
   "status": "discrepancies",
   "report": {
-    "matched": 98,
+    "matched": 97,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -16,7 +16,7 @@
     "oursOnly": [
       {
         "title": "I Don't Want to Be a Magical Girl",
-        "startTime": "2027-01-30T13:00:00-08:00"
+        "startTime": "2027-01-31T13:00:00-08:00"
       },
       {
         "title": "Cameron Winter at Carnegie Hall",
