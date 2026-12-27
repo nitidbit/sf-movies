@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-26T13:51:29.288Z",
+  "generatedAt": "2026-12-27T13:51:10.669Z",
   "status": "discrepancies",
   "report": {
-    "matched": 73,
+    "matched": 69,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -66,16 +66,8 @@
     ],
     "scenefOnly": [
       {
-        "title": "La Gradiva",
-        "startTime": "2027-01-09T15:00:00-08:00"
-      },
-      {
         "title": "The Doctrine",
         "startTime": "2027-01-12T18:00:00-08:00"
-      },
-      {
-        "title": "Artificial",
-        "startTime": "2027-01-16T20:45:00-08:00"
       }
     ],
     "collapsedDuplicates": 0,

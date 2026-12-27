@@ -57,6 +57,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-06T18:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270106-1840",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "That Day, On the Beach (New Restoration)",
     "startTime": "2027-01-01T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/that-day-on-the-beach/#showtimes-20270101-1500",
@@ -106,17 +113,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur – Oscar® Shortlisted!",
-    "startTime": "2027-01-02T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
-    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "2026 Sundance Film Festival Short Film Tour",
     "startTime": "2027-01-02T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
     "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
   },
   {
     "theater": "Roxie",
@@ -190,6 +197,13 @@
   },
   {
     "theater": "Roxie",
+    "title": "Steal This Story, Please!",
+    "startTime": "2027-01-05T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/steal-this-story-please-2/#showtimes-20270105-1800",
+    "synopsis": "Amy Goodman and director Tia Lessin will join us in person for a Q&A on Tuesday, January 5! Amy Goodman takes on soldiers, politicians, […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Man’s Castle (1933)",
     "startTime": "2027-01-05T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/mans-castle-1933/#showtimes-20270105-1800",
@@ -197,10 +211,10 @@
   },
   {
     "theater": "Roxie",
-    "title": "Steal This Story, Please!",
-    "startTime": "2027-01-05T18:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/steal-this-story-please-2/#showtimes-20270105-1800",
-    "synopsis": "Amy Goodman and director Tia Lessin will join us in person for a Q&A on Tuesday, January 5! Amy Goodman takes on soldiers, politicians, […]"
+    "title": "Hen",
+    "startTime": "2027-01-05T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/hen/#showtimes-20270105-2000",
+    "synopsis": "Why did the chicken cross the road? Perhaps she was simply in search of a better life… György Pálfi’s wildly original HEN follows a […]"
   },
   {
     "theater": "Roxie",
@@ -212,8 +226,8 @@
   {
     "theater": "Roxie",
     "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
-    "startTime": "2027-01-06T18:40:00-08:00",
-    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270106-1840",
+    "startTime": "2027-01-06T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270106-1800",
     "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
   },
   {
@@ -271,6 +285,13 @@
     "startTime": "2027-01-08T20:40:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270108-2040",
     "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-09T15:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270109-1500",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
     "theater": "Roxie",
@@ -379,10 +400,24 @@
   },
   {
     "theater": "Roxie",
+    "title": "Artificial",
+    "startTime": "2027-01-16T20:45:00-08:00",
+    "sourceUrl": "https://roxie.com/film/artificial/#showtimes-20270116-2045",
+    "synopsis": "Luca Guadagnino’s ARTIFICIAL: the untold story of power, greed, and betrayal behind the raceto control the future. Follows the confusing firing and rehiring cycle […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "New People: Whisper of the Heart",
     "startTime": "2027-01-17T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-whisper-of-the-heart/#showtimes-20270117-1300",
     "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. The first and only feature directed by veteran […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Goodbye South, Goodbye (4K Restoration)",
+    "startTime": "2027-01-17T15:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/goodbye-south-goodbye/#showtimes-20270117-1500",
+    "synopsis": "NEW 4K RESTORATION Riding the momentum from a trio of internationally acclaimed gems (A City of SadnessThe Puppetmaster, and Good Men, Good Women), Hou Hsiao-hsien […]"
   },
   {
     "theater": "Roxie",
