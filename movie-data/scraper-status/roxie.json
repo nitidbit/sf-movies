@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-27T13:51:10.669Z",
+  "generatedAt": "2026-12-28T13:51:20.053Z",
   "status": "discrepancies",
   "report": {
-    "matched": 69,
+    "matched": 63,
     "timeMismatches": [],
     "titleMismatches": [
       {

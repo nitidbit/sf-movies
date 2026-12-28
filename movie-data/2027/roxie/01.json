@@ -113,17 +113,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "2026 Sundance Film Festival Short Film Tour",
-    "startTime": "2027-01-02T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
-    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur – Oscar® Shortlisted!",
     "startTime": "2027-01-02T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
   },
   {
     "theater": "Roxie",
@@ -274,17 +274,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "La Gradiva",
-    "startTime": "2027-01-08T20:40:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270108-2040",
-    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "2026 Sundance Film Festival Short Film Tour",
     "startTime": "2027-01-08T20:40:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270108-2040",
     "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270108-2040",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
     "theater": "Roxie",
