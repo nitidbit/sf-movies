@@ -1,14 +1,14 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-28T13:51:20.053Z",
+  "generatedAt": "2026-12-29T13:51:15.002Z",
   "status": "discrepancies",
   "report": {
-    "matched": 63,
+    "matched": 70,
     "timeMismatches": [],
     "titleMismatches": [
       {
-        "startTime": "2027-01-10T15:50:00-08:00",
+        "startTime": "2027-01-10T15:55:00-08:00",
         "ourTitle": "Dr. Strangelove or: How I Learned to Stop Worrying (35mm)",
         "scenefTitle": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
       },
@@ -64,12 +64,7 @@
         "startTime": "2027-02-12T20:45:00-08:00"
       }
     ],
-    "scenefOnly": [
-      {
-        "title": "The Doctrine",
-        "startTime": "2027-01-12T18:00:00-08:00"
-      }
-    ],
+    "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
       "ours": 2,

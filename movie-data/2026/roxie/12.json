@@ -1142,17 +1142,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "La Gradiva",
-    "startTime": "2026-12-29T20:05:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261229-2005",
-    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Fatherland – Oscar® Shortlisted!",
     "startTime": "2026-12-29T20:05:00-08:00",
     "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20261229-2005",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Poland FATHERLAND centres on the relationship between the Nobel Prize-winning writer […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2026-12-29T20:05:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20261229-2005",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
   },
   {
     "theater": "Roxie",
