@@ -33,6 +33,30 @@
   },
   {
     "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2027-01-02T11:30:00-08:00",
+    "sourceUrl": "https://scenef.com/go/46b72df904da",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Best in Show",
+    "startTime": "2027-01-02T12:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/abb407e69625",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Invasion of the Body Snatchers",
+    "startTime": "2027-01-02T14:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/b7ca559d8f44",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Debut",
     "startTime": "2027-01-01T11:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/687040aba118",
@@ -193,19 +217,19 @@
   },
   {
     "theater": "Alamo",
-    "title": "Avengers: Doomsday",
-    "startTime": "2027-01-02T11:30:00-08:00",
-    "sourceUrl": "https://scenef.com/go/46b72df904da",
-    "attribution": "Showtimes via SceneF.com",
-    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
-  },
-  {
-    "theater": "Alamo",
     "title": "Werwulf",
     "startTime": "2027-01-02T11:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/adcfd0abdee4",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Best in Show",
+    "startTime": "2027-01-02T11:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/e8a372ce08f9",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
   },
   {
     "theater": "Alamo",
@@ -217,19 +241,27 @@
   },
   {
     "theater": "Alamo",
-    "title": "Best in Show",
-    "startTime": "2027-01-02T12:20:00-08:00",
-    "sourceUrl": "https://scenef.com/go/abb407e69625",
+    "title": "The Debut",
+    "startTime": "2027-01-02T12:15:00-08:00",
+    "sourceUrl": "https://scenef.com/go/1b207a39b849",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
+    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
   },
   {
     "theater": "Alamo",
-    "title": "Invasion of the Body Snatchers",
-    "startTime": "2027-01-02T14:50:00-08:00",
-    "sourceUrl": "https://scenef.com/go/b7ca559d8f44",
+    "title": "Avengers: Doomsday",
+    "startTime": "2027-01-02T12:50:00-08:00",
+    "sourceUrl": "https://scenef.com/go/d73c4a5eb78c",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth."
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Avengers: Doomsday",
+    "startTime": "2027-01-02T14:20:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3f9f981146cc",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
   },
   {
     "theater": "Alamo",
@@ -281,6 +313,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "The Debut",
+    "startTime": "2027-01-02T18:35:00-08:00",
+    "sourceUrl": "https://scenef.com/go/3e7ad62791f8",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
+  },
+  {
+    "theater": "Alamo",
     "title": "Dire Duplicity",
     "startTime": "2027-01-02T18:45:00-08:00",
     "sourceUrl": "https://scenef.com/go/b91aa04e4353",
@@ -318,6 +358,14 @@
     "sourceUrl": "https://scenef.com/go/ac37d195275f",
     "attribution": "Showtimes via SceneF.com",
     "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+  },
+  {
+    "theater": "Alamo",
+    "title": "Dune: Part Three",
+    "startTime": "2027-01-02T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/2e6159594efb",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
   },
   {
     "theater": "Alamo",
@@ -557,7 +605,7 @@
     "startTime": "2027-01-04T17:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/c34df4c12267",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1021,7 +1069,7 @@
     "startTime": "2027-01-07T14:20:00-08:00",
     "sourceUrl": "https://scenef.com/go/d9f22133db0b",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1045,7 +1093,7 @@
     "startTime": "2027-01-07T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/1c7d76411248",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1061,7 +1109,7 @@
     "startTime": "2027-01-07T21:40:00-08:00",
     "sourceUrl": "https://scenef.com/go/46ed290a2b10",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1077,7 +1125,7 @@
     "startTime": "2027-01-08T14:20:00-08:00",
     "sourceUrl": "https://scenef.com/go/c02a9c04e268",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1085,7 +1133,7 @@
     "startTime": "2027-01-08T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/39b4a90042ff",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1109,7 +1157,7 @@
     "startTime": "2027-01-09T14:20:00-08:00",
     "sourceUrl": "https://scenef.com/go/04073283d586",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1125,7 +1173,7 @@
     "startTime": "2027-01-09T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/63975f8cacb6",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1133,7 +1181,7 @@
     "startTime": "2027-01-10T14:20:00-08:00",
     "sourceUrl": "https://scenef.com/go/3f04d0469659",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
@@ -1149,7 +1197,7 @@
     "startTime": "2027-01-10T18:00:00-08:00",
     "sourceUrl": "https://scenef.com/go/434b3f575352",
     "attribution": "Showtimes via SceneF.com",
-    "synopsis": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    "synopsis": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
   },
   {
     "theater": "Alamo",
