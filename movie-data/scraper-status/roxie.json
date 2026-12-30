@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-29T13:51:15.002Z",
+  "generatedAt": "2026-12-30T13:51:14.838Z",
   "status": "discrepancies",
   "report": {
-    "matched": 70,
+    "matched": 72,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -28,6 +28,10 @@
         "startTime": "2027-01-15T18:30:00-08:00"
       },
       {
+        "title": "All of a Sudden – Oscar® Shortlisted!",
+        "startTime": "2027-01-15T18:30:00-08:00"
+      },
+      {
         "title": "New People: Whisper of the Heart",
         "startTime": "2027-01-16T16:00:00-08:00"
       },
@@ -41,6 +45,10 @@
       },
       {
         "title": "New People: All of a Sudden – Oscar® Shortlisted!",
+        "startTime": "2027-01-22T18:30:00-08:00"
+      },
+      {
+        "title": "All of a Sudden – Oscar® Shortlisted!",
         "startTime": "2027-01-22T18:30:00-08:00"
       },
       {

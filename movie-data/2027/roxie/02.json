@@ -1,6 +1,13 @@
 [
   {
     "theater": "Roxie",
+    "title": "Sweet Sweetback’s Baadasssss Song",
+    "startTime": "2027-02-01T18:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/sweet-sweetbacks-baadasssss-song/#showtimes-20270201-1800",
+    "synopsis": "Followed by a conversation with Santi Elijah Holley, author of Beg Borrow Steal: The Visionary Art of Melvin Van Peebles and the Rise of […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "New People: Millennium Mambo",
     "startTime": "2027-02-12T20:45:00-08:00",
     "sourceUrl": "https://roxie.com/film/new-people-millennium-mambo/#showtimes-20270212-2045",
