@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-29T13:39:39.821Z",
+  "generatedAt": "2026-12-30T13:39:58.390Z",
   "status": "discrepancies",
   "report": {
-    "matched": 6,
+    "matched": 5,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -44,6 +44,10 @@
         "startTime": "2027-01-10T10:00:00-08:00"
       },
       {
+        "title": "Closed for a Private Event",
+        "startTime": "2027-01-10T12:30:00-08:00"
+      },
+      {
         "title": "The Wild Robot",
         "startTime": "2027-01-16T10:00:00-08:00"
       },
@@ -74,6 +78,10 @@
       {
         "title": "LIVE MUSIC: BB Wisely (Presented by THROWIN' BO'S)",
         "startTime": "2027-01-27T20:00:00-08:00"
+      },
+      {
+        "title": "A Bronx Tale (plus Q&A with \"C\" Lillo Brancato presented by BIBO Events - SOLD OUT!)",
+        "startTime": "2027-01-29T19:30:00-08:00"
       },
       {
         "title": "The Iron Giant",
@@ -176,7 +184,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 10,
+      "ours": 8,
       "scenef": 0
     }
   }
