@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-30T13:51:14.838Z",
+  "generatedAt": "2026-12-31T13:51:17.541Z",
   "status": "discrepancies",
   "report": {
-    "matched": 72,
+    "matched": 70,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -19,10 +19,6 @@
       }
     ],
     "oursOnly": [
-      {
-        "title": "Theater Closed: Dec. 31, 2026",
-        "startTime": "2026-12-31T18:00:00-08:00"
-      },
       {
         "title": "New People: All of a Sudden – Oscar® Shortlisted!",
         "startTime": "2027-01-15T18:30:00-08:00"
@@ -42,6 +38,10 @@
       {
         "title": "New People: Whisper of the Heart",
         "startTime": "2027-01-17T13:00:00-08:00"
+      },
+      {
+        "title": "New People: All About Lily Chou-Chou",
+        "startTime": "2027-01-17T15:20:00-08:00"
       },
       {
         "title": "New People: All of a Sudden – Oscar® Shortlisted!",
@@ -75,7 +75,7 @@
     "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 2,
+      "ours": 3,
       "scenef": 0
     }
   }

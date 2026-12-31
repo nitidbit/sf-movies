@@ -102,7 +102,7 @@
     "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
     "startTime": "2027-01-02T15:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270102-1530",
-    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
   },
   {
     "theater": "Roxie",
@@ -120,17 +120,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "Minotaur – Oscar® Shortlisted!",
-    "startTime": "2027-01-02T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
-    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "2026 Sundance Film Festival Short Film Tour",
     "startTime": "2027-01-02T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
     "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Minotaur – Oscar® Shortlisted!",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
+    "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
   },
   {
     "theater": "Roxie",
@@ -165,7 +165,7 @@
     "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
     "startTime": "2027-01-03T18:10:00-08:00",
     "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270103-1810",
-    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
   },
   {
     "theater": "Roxie",
@@ -242,7 +242,7 @@
     "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
     "startTime": "2027-01-06T18:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270106-1800",
-    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find […]"
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
   },
   {
     "theater": "Roxie",
@@ -309,13 +309,6 @@
   },
   {
     "theater": "Roxie",
-    "title": "La Gradiva",
-    "startTime": "2027-01-08T20:40:00-08:00",
-    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270108-2040",
-    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "2026 Sundance Film Festival Short Film Tour",
     "startTime": "2027-01-08T20:40:00-08:00",
     "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270108-2040",
@@ -323,10 +316,24 @@
   },
   {
     "theater": "Roxie",
+    "title": "La Gradiva",
+    "startTime": "2027-01-08T20:40:00-08:00",
+    "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270108-2040",
+    "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
     "title": "Fatherland – Oscar® Shortlisted!",
     "startTime": "2027-01-09T13:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/fatherland/#showtimes-20270109-1300",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – Poland FATHERLAND centres on the relationship between the Nobel Prize-winning writer […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-09T15:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270109-1500",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
   },
   {
     "theater": "Roxie",
@@ -523,6 +530,13 @@
     "startTime": "2027-01-17T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/goodbye-south-goodbye/#showtimes-20270117-1500",
     "synopsis": "NEW 4K RESTORATION Riding the momentum from a trio of internationally acclaimed gems (A City of SadnessThe Puppetmaster, and Good Men, Good Women), Hou Hsiao-hsien […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: All About Lily Chou-Chou",
+    "startTime": "2027-01-17T15:20:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-all-about-lily-chou-chou/#showtimes-20270117-1520",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. For kids around the world, music is often […]"
   },
   {
     "theater": "Roxie",
