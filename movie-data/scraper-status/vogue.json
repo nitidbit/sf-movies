@@ -1,10 +1,10 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2026-12-31T13:28:28.498Z",
+  "generatedAt": "2027-01-01T13:28:28.014Z",
   "status": "discrepancies",
   "report": {
-    "matched": 28,
+    "matched": 26,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -25,10 +25,6 @@
     ],
     "oursOnly": [],
     "scenefOnly": [
-      {
-        "title": "Purple NYE With PURPLE RAIN And Sign \"O\" The Times",
-        "startTime": "2026-12-31T21:00:00-08:00"
-      },
       {
         "title": "Onwards and Sideways",
         "startTime": "2027-02-18T19:30:00-08:00"
@@ -148,7 +144,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
+      "ours": 5,
       "scenef": 0
     }
   }
