@@ -1145,6 +1145,14 @@
   },
   {
     "theater": "Alamo",
+    "title": "Artificial",
+    "startTime": "2027-01-08T21:40:00-08:00",
+    "sourceUrl": "https://scenef.com/go/584878c78699",
+    "attribution": "Showtimes via SceneF.com",
+    "synopsis": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race."
+  },
+  {
+    "theater": "Alamo",
     "title": "The Getaway",
     "startTime": "2027-01-09T12:30:00-08:00",
     "sourceUrl": "https://scenef.com/go/1500709b3496",
