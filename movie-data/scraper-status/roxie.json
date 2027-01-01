@@ -1,10 +1,10 @@
 {
   "slug": "roxie",
   "theater": "Roxie",
-  "generatedAt": "2026-12-31T13:51:17.541Z",
+  "generatedAt": "2027-01-01T13:51:04.343Z",
   "status": "discrepancies",
   "report": {
-    "matched": 70,
+    "matched": 71,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -20,11 +20,11 @@
     ],
     "oursOnly": [
       {
-        "title": "New People: All of a Sudden – Oscar® Shortlisted!",
+        "title": "All of a Sudden – Oscar® Shortlisted!",
         "startTime": "2027-01-15T18:30:00-08:00"
       },
       {
-        "title": "All of a Sudden – Oscar® Shortlisted!",
+        "title": "New People: All of a Sudden – Oscar® Shortlisted!",
         "startTime": "2027-01-15T18:30:00-08:00"
       },
       {
@@ -75,7 +75,7 @@
     "scenefOnly": [],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 3,
+      "ours": 2,
       "scenef": 0
     }
   }

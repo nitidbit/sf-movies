@@ -120,17 +120,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "2026 Sundance Film Festival Short Film Tour",
-    "startTime": "2027-01-02T20:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
-    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "Minotaur – Oscar® Shortlisted!",
     "startTime": "2027-01-02T20:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/minotaur/#showtimes-20270102-2000",
     "synopsis": "Shortlisted for Best International Feature Film at the 99th Academy Awards (2027) – France Winner of the Grand Prix at Cannes, MINOTAUR is the […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "startTime": "2027-01-02T20:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/#showtimes-20270102-2000",
+    "synopsis": "This year’s Sundance Short Film Tour screenings at the Roxie are dedicated to the memory of Mike Plante, our longtime collaborator and dear friend […]"
   },
   {
     "theater": "Roxie",
@@ -158,7 +158,7 @@
     "title": "La Bola Negra – Oscar® Shortlisted!",
     "startTime": "2027-01-03T15:20:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20270103-1520",
-    "synopsis": "Special 35mm Screenings – Sunday, January 3, 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, […]"
+    "synopsis": "Special 35mm Screenings – Sunday, January 3 (At Rush), 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International […]"
   },
   {
     "theater": "Roxie",
@@ -330,17 +330,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
-    "startTime": "2027-01-09T15:00:00-08:00",
-    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270109-1500",
-    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "La Gradiva",
     "startTime": "2027-01-09T15:00:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-gradiva/#showtimes-20270109-1500",
     "synopsis": "In the shadow of Vesuvius, a group of French teenagers on a class trip to Naples grapple with the anxiety and exhilaration of their […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "A Fox Under a Pink Moon – Oscar® Shortlisted!",
+    "startTime": "2027-01-09T15:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/a-fox-under-a-pink-moon-oscar-shortlisted/#showtimes-20270109-1500",
+    "synopsis": "Shortlisted for Best Documentary Feature Film at the 99th Academy Awards (2027) Producer Becky Lichtenfeld in person for a Q&A following the 3 PM […]"
   },
   {
     "theater": "Roxie",
@@ -368,7 +368,7 @@
     "title": "La Bola Negra – Oscar® Shortlisted!",
     "startTime": "2027-01-09T20:40:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20270109-2040",
-    "synopsis": "Special 35mm Screenings – Sunday, January 3, 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, […]"
+    "synopsis": "Special 35mm Screenings – Sunday, January 3 (At Rush), 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International […]"
   },
   {
     "theater": "Roxie",
@@ -390,6 +390,13 @@
     "startTime": "2027-01-10T15:55:00-08:00",
     "sourceUrl": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/#showtimes-20270110-1555",
     "synopsis": "New technology, old behavior. Playing in 35mm on January 10 & 13 before our run of Luca Guadagnino’s ARTIFICIAL, Stanley Kubrick’s razor-sharp satire takes […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "Nuisance Bear",
+    "startTime": "2027-01-10T17:00:00-08:00",
+    "sourceUrl": "https://roxie.com/film/nuisance-bear/#showtimes-20270110-1700",
+    "synopsis": "“Truly groundbreaking” – Werner Herzog “A David Attenborough doc shot by someone on shrooms.” – i-D Magazine For thousands of years, polar bears have […]"
   },
   {
     "theater": "Roxie",
@@ -424,7 +431,7 @@
     "title": "La Bola Negra – Oscar® Shortlisted!",
     "startTime": "2027-01-12T20:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/la-bola-negra/#showtimes-20270112-2030",
-    "synopsis": "Special 35mm Screenings – Sunday, January 3, 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International Feature Film, […]"
+    "synopsis": "Special 35mm Screenings – Sunday, January 3 (At Rush), 9 & 12 To celebrate LA BOLA NEGRA making the Oscar shortlist for Best International […]"
   },
   {
     "theater": "Roxie",
@@ -463,17 +470,17 @@
   },
   {
     "theater": "Roxie",
-    "title": "New People: All of a Sudden – Oscar® Shortlisted!",
-    "startTime": "2027-01-15T18:30:00-08:00",
-    "sourceUrl": "https://roxie.com/film/new-people-all-of-a-sudden/#showtimes-20270115-1830",
-    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. SNEAK PREVIEWCo-presented by the Japan Society of Northern […]"
-  },
-  {
-    "theater": "Roxie",
     "title": "All of a Sudden – Oscar® Shortlisted!",
     "startTime": "2027-01-15T18:30:00-08:00",
     "sourceUrl": "https://roxie.com/film/all-of-a-sudden/#showtimes-20270115-1830",
     "synopsis": "Shows on January 15 & 22 are at New People Cinema in Japantown! Co-presented by the Japan Society of Northern California Shortlisted for Best […]"
+  },
+  {
+    "theater": "Roxie",
+    "title": "New People: All of a Sudden – Oscar® Shortlisted!",
+    "startTime": "2027-01-15T18:30:00-08:00",
+    "sourceUrl": "https://roxie.com/film/new-people-all-of-a-sudden/#showtimes-20270115-1830",
+    "synopsis": "All listed screenings take place at NEW PEOPLE CINEMA, located at 1746 Post Street in Japantown. SNEAK PREVIEWCo-presented by the Japan Society of Northern […]"
   },
   {
     "theater": "Roxie",
