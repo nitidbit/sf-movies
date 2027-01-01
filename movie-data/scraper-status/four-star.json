@@ -1,16 +1,36 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2026-12-31T13:39:45.749Z",
+  "generatedAt": "2027-01-01T13:39:41.669Z",
   "status": "discrepancies",
   "report": {
-    "matched": 8,
+    "matched": 20,
     "timeMismatches": [],
     "titleMismatches": [
       {
         "startTime": "2027-01-02T20:00:00-08:00",
         "ourTitle": "LIVE MUSIC: her devotion (fka Buddy Junior), Mox, Crosswords",
         "scenefTitle": "LIVE MUSIC: her devotion, Mox, Crosswords"
+      },
+      {
+        "startTime": "2027-01-07T19:30:00-08:00",
+        "ourTitle": "CAGE CUTS: Bad Lieutenant: Port of Call New Orleans",
+        "scenefTitle": "The Bad Lieutenant - Port of Call: New Orleans"
+      },
+      {
+        "startTime": "2027-01-09T12:30:00-08:00",
+        "ourTitle": "CAGE CUTS: Bad Lieutenant: Port of Call New Orleans",
+        "scenefTitle": "The Bad Lieutenant - Port of Call: New Orleans"
+      },
+      {
+        "startTime": "2027-01-10T16:15:00-08:00",
+        "ourTitle": "CAGE CUTS: Bad Lieutenant: Port of Call New Orleans",
+        "scenefTitle": "The Bad Lieutenant - Port of Call: New Orleans"
+      },
+      {
+        "startTime": "2027-01-17T18:00:00-08:00",
+        "ourTitle": "Hobitit (Presented by MEDIA MELTDOWN MOVIE MADHOUSE)",
+        "scenefTitle": "Media Meltdown Movie Madhouse presents: Hobitit"
       },
       {
         "startTime": "2027-02-28T19:00:00-08:00",
@@ -32,6 +52,10 @@
         "startTime": "2027-01-03T10:00:00-08:00"
       },
       {
+        "title": "Blow Up (Presented by NUITE MODERNE)",
+        "startTime": "2027-01-08T19:30:00-08:00"
+      },
+      {
         "title": "The Muppet Movie",
         "startTime": "2027-01-09T10:00:00-08:00"
       },
@@ -48,12 +72,20 @@
         "startTime": "2027-01-10T12:30:00-08:00"
       },
       {
+        "title": "FOGCUTTER FILM SERIES: VOLUME 28 - Two Mules for Sister Sara (Hosted by Robert Mailer Anderson)",
+        "startTime": "2027-01-13T18:00:00-08:00"
+      },
+      {
         "title": "The Wild Robot",
         "startTime": "2027-01-16T10:00:00-08:00"
       },
       {
         "title": "The Wild Robot",
         "startTime": "2027-01-17T10:00:00-08:00"
+      },
+      {
+        "title": "The Kinks: Starmaker (Presented by CHUCK PROPHET'S CINEMA DISCOTEQUE plus Q&A)",
+        "startTime": "2027-01-19T19:00:00-08:00"
       },
       {
         "title": "Kung Fu Panda",
@@ -96,6 +128,10 @@
         "startTime": "2027-01-31T10:00:00-08:00"
       },
       {
+        "title": "Local Critique",
+        "startTime": "2027-01-31T14:00:00-08:00"
+      },
+      {
         "title": "LIVE MUSIC: Storefront Church (Presented by THROWIN' BO'S)",
         "startTime": "2027-02-19T20:00:00-08:00"
       }
@@ -106,56 +142,12 @@
         "startTime": "2027-01-03T12:45:00-08:00"
       },
       {
-        "title": "The Bad Lieutenant - Port of Call: New Orleans",
-        "startTime": "2027-01-07T19:30:00-08:00"
-      },
-      {
         "title": "Blow-Up",
         "startTime": "2027-01-08T20:00:00-08:00"
       },
       {
-        "title": "The Bad Lieutenant - Port of Call: New Orleans",
-        "startTime": "2027-01-09T12:30:00-08:00"
-      },
-      {
-        "title": "8MM",
-        "startTime": "2027-01-09T15:15:00-08:00"
-      },
-      {
-        "title": "The Bad Lieutenant - Port of Call: New Orleans",
-        "startTime": "2027-01-10T16:15:00-08:00"
-      },
-      {
-        "title": "8MM",
-        "startTime": "2027-01-10T19:00:00-08:00"
-      },
-      {
-        "title": "High Heels",
-        "startTime": "2027-01-14T19:30:00-08:00"
-      },
-      {
-        "title": "Night Moves",
-        "startTime": "2027-01-21T19:30:00-08:00"
-      },
-      {
-        "title": "The French Connection",
-        "startTime": "2027-01-22T19:30:00-08:00"
-      },
-      {
-        "title": "Night Moves",
-        "startTime": "2027-01-23T12:30:00-08:00"
-      },
-      {
-        "title": "The French Connection",
-        "startTime": "2027-01-23T15:00:00-08:00"
-      },
-      {
-        "title": "The French Connection",
-        "startTime": "2027-01-24T12:30:00-08:00"
-      },
-      {
-        "title": "Night Moves",
-        "startTime": "2027-01-24T15:00:00-08:00"
+        "title": "Two Mules for Sister Sara",
+        "startTime": "2027-01-13T19:00:00-08:00"
       },
       {
         "title": "COMEDY: Erik Martini",
