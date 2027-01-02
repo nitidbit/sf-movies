@@ -1,10 +1,10 @@
 {
   "slug": "vogue",
   "theater": "Vogue",
-  "generatedAt": "2027-01-01T13:28:28.014Z",
+  "generatedAt": "2027-01-02T13:28:22.879Z",
   "status": "discrepancies",
   "report": {
-    "matched": 26,
+    "matched": 24,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -102,7 +102,7 @@
         "startTime": "2027-02-23T17:00:00-08:00"
       },
       {
-        "title": "Extra Geography",
+        "title": "Skintown",
         "startTime": "2027-02-23T19:15:00-08:00"
       },
       {
@@ -144,7 +144,7 @@
     ],
     "collapsedDuplicates": 0,
     "excluded": {
-      "ours": 5,
+      "ours": 2,
       "scenef": 0
     }
   }
