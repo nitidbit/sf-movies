@@ -1,10 +1,10 @@
 {
   "slug": "balboa",
   "theater": "Balboa",
-  "generatedAt": "2027-01-01T13:21:21.416Z",
+  "generatedAt": "2027-01-02T13:21:27.499Z",
   "status": "discrepancies",
   "report": {
-    "matched": 83,
+    "matched": 77,
     "timeMismatches": [],
     "titleMismatches": [],
     "oursOnly": [
@@ -69,7 +69,7 @@
     ],
     "collapsedDuplicates": 2,
     "excluded": {
-      "ours": 25,
+      "ours": 7,
       "scenef": 0
     }
   }
