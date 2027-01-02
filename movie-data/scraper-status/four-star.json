@@ -1,10 +1,10 @@
 {
   "slug": "four-star",
   "theater": "4-Star",
-  "generatedAt": "2027-01-01T13:39:41.669Z",
+  "generatedAt": "2027-01-02T13:39:52.194Z",
   "status": "discrepancies",
   "report": {
-    "matched": 20,
+    "matched": 21,
     "timeMismatches": [],
     "titleMismatches": [
       {
@@ -31,6 +31,11 @@
         "startTime": "2027-01-17T18:00:00-08:00",
         "ourTitle": "Hobitit (Presented by MEDIA MELTDOWN MOVIE MADHOUSE)",
         "scenefTitle": "Media Meltdown Movie Madhouse presents: Hobitit"
+      },
+      {
+        "startTime": "2027-01-19T19:00:00-08:00",
+        "ourTitle": "The Kinks: Starmaker (Presented by CHUCK PROPHET'S CINEMA DISCOTEQUE plus LIVE MUSIC from The Rubinoos & Special Guests)",
+        "scenefTitle": "The Kinks: Starmaker plus LIVE MUSIC"
       },
       {
         "startTime": "2027-02-28T19:00:00-08:00",
@@ -84,10 +89,6 @@
         "startTime": "2027-01-17T10:00:00-08:00"
       },
       {
-        "title": "The Kinks: Starmaker (Presented by CHUCK PROPHET'S CINEMA DISCOTEQUE plus Q&A)",
-        "startTime": "2027-01-19T19:00:00-08:00"
-      },
-      {
         "title": "Kung Fu Panda",
         "startTime": "2027-01-23T10:00:00-08:00"
       },
@@ -129,7 +130,7 @@
       },
       {
         "title": "Local Critique",
-        "startTime": "2027-01-31T14:00:00-08:00"
+        "startTime": "2027-01-31T15:00:00-08:00"
       },
       {
         "title": "LIVE MUSIC: Storefront Church (Presented by THROWIN' BO'S)",
